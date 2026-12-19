@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T15:40:25.632Z",
+  "gerado_em": "2026-12-19T20:00:25.534Z",
   "total": 100,
   "fonte": "https://leocercilier.github.io/shopee-achadinho/ofertas.html",
   "api": "shopee-products-v2",
@@ -17,7 +17,7 @@
       "vendas": 0,
       "avaliacao": "0",
       "desconto_percentual": 10,
-      "coletado_em": "2026-12-19T15:40:19.767Z",
+      "coletado_em": "2026-12-19T20:00:20.179Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -30,10 +30,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820ld-mpwueir89x4w63"
       ],
-      "vendas": 457,
+      "vendas": 448,
       "avaliacao": "4.9",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:19.767Z",
+      "coletado_em": "2026-12-19T20:00:20.179Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -49,7 +49,7 @@
       "vendas": 661,
       "avaliacao": "4.9",
       "desconto_percentual": 41,
-      "coletado_em": "2026-12-19T15:40:19.767Z",
+      "coletado_em": "2026-12-19T20:00:20.179Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -62,266 +62,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lk-mszm54432whw99"
       ],
-      "vendas": 156,
+      "vendas": 154,
       "avaliacao": "4.9",
       "desconto_percentual": 41,
-      "coletado_em": "2026-12-19T15:40:19.767Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "17589870782",
-      "titulo": "Macaquinho Manga Longa Suplex Poliamida Verão Com Ziper",
-      "preco": "39.11",
-      "preco_formatado": "R$ 39,11",
-      "link": "https://s.shopee.com.br/6AnUEubvFf",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-uvehpbsdgzjv5a",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-22110-uvehpbsdgzjv5a"
-      ],
-      "vendas": 11,
-      "avaliacao": "4.7",
-      "desconto_percentual": 18,
-      "coletado_em": "2026-12-19T15:40:19.767Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "58268938780",
-      "titulo": "kit Canecas de Vidro Resistente Duralex Aspen 300ml",
-      "preco": "25.74",
-      "preco_formatado": "R$ 25,74",
-      "link": "https://s.shopee.com.br/60U42bcYac",
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lw-mtvpbhhoqzuo5c",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134201-820lw-mtvpbhhoqzuo5c"
-      ],
-      "vendas": 90,
-      "avaliacao": "4.8",
-      "desconto_percentual": 34,
-      "coletado_em": "2026-12-19T15:40:19.767Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "22892929307",
-      "titulo": "Vestido Femino Longo Empina Bumbum Vestido Cruzado Casual Tecido Elegante Festa",
-      "preco": "49.99",
-      "preco_formatado": "R$ 49,99",
-      "link": "https://s.shopee.com.br/7Ag1QkY7Dt",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mlsg9ad98n443a",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lc-mlsg9ad98n443a"
-      ],
-      "vendas": 4,
-      "avaliacao": "4.8",
-      "desconto_percentual": 44,
-      "coletado_em": "2026-12-19T15:40:19.767Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "22298834279",
-      "titulo": "Churrasqueira para Espetinho Profissional Grande 1 Metro Com Duas Grelhas Churrasqueira Reforçada",
-      "preco": "1033.5",
-      "preco_formatado": "R$ 1.033,50",
-      "link": "https://s.shopee.com.br/70MbERYkYq",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mq3hw9vly96rcc",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820m4-mq3hw9vly96rcc"
-      ],
-      "vendas": 33,
-      "avaliacao": "4.8",
-      "desconto_percentual": 35,
-      "coletado_em": "2026-12-19T15:40:19.767Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "22198020270",
-      "titulo": "Árvore de Natal Pinheiro Verde 60cm ou 120 cm  com 50 e 100 Galhos",
-      "preco": "24.99",
-      "preco_formatado": "R$ 24,99",
-      "link": "https://s.shopee.com.br/6q3B28ZNtr",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mtfhcncjw7b61e",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820mc-mtfhcncjw7b61e"
-      ],
-      "vendas": 44,
-      "avaliacao": "4.5",
-      "desconto_percentual": 42,
-      "coletado_em": "2026-12-19T15:40:19.767Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "23299651296",
-      "titulo": "Garrafa Térmica 1200ml BTS 2.0 Edição Especia",
-      "preco": "39.99",
-      "preco_formatado": "R$ 39,99",
-      "link": "https://s.shopee.com.br/6fjkppa1Eo",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mrkmai3usxs51d",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820m1-mrkmai3usxs51d"
-      ],
-      "vendas": 282,
-      "avaliacao": "4.8",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:19.768Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "40284836189",
-      "titulo": "Árvore de Natal 1,20m Kit Completo 121 Enfeites Pinheiro Verde Decorado Natalino Premium",
-      "preco": "78.9",
-      "preco_formatado": "R$ 78,90",
-      "link": "https://s.shopee.com.br/7fcI1fWDD2",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mto311tdw7pf20",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lc-mto311tdw7pf20"
-      ],
-      "vendas": 1766,
-      "avaliacao": "4.6",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:19.768Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "46567801598",
-      "titulo": "Petisqueira de Madeira Natalina Pinheiro com Divisões Personalizada - Tábua de Frios Natal",
-      "preco": "39",
-      "preco_formatado": "R$ 39,00",
-      "link": "https://s.shopee.com.br/7pviDyVZs5",
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820ld-mutyljaze9s05b",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134201-820ld-mutyljaze9s05b"
-      ],
-      "vendas": 4,
-      "avaliacao": "4.9",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:19.768Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "22294310558",
-      "titulo": "Maquina Cafeteira Philips Walita serie 1220 Expresso Italiana Automática com Moedor",
-      "preco": "3300",
-      "preco_formatado": "R$ 3.300,00",
-      "link": "https://s.shopee.com.br/7VIrpMWqY3",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwj-md4pwehwqwop43",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-7rdwj-md4pwehwqwop43"
-      ],
-      "vendas": 0,
-      "avaliacao": "4.9",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:19.768Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "58250147016",
-      "titulo": "Kit com 10 Taças de Champanhe /  Espumante Acrílico -  Transparente Com Borda Dourada - Obs:  Liso, sem personalização",
-      "preco": "49.9",
-      "preco_formatado": "R$ 49,90",
-      "link": "https://s.shopee.com.br/7KzRd3XTt0",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfgg3ffm68061",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfgg3ffm68061"
-      ],
-      "vendas": 104,
-      "avaliacao": "4.9",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:19.768Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "46868561309",
-      "titulo": "Kit 100 Bolas Natal Com Estrela Brinde Ponteira Flor Enfeite  Decoração Árvore Mista OU KIT Com 50 Bolinhas",
-      "preco": "69.98",
-      "preco_formatado": "R$ 69,98",
-      "link": "https://s.shopee.com.br/8KryotTfrE",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218"
-      ],
-      "vendas": 430,
-      "avaliacao": "4.9",
-      "desconto_percentual": 44,
-      "coletado_em": "2026-12-19T15:40:19.768Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "58062791146",
-      "titulo": "Um Conjunto De Luzes De Corda De Cortina LED Para Janela Alimentada Por Bateria Com 8 Modos , Luz De Fada Quarto , Festa",
-      "preco": "34.94",
-      "preco_formatado": "R$ 34,94",
-      "link": "https://s.shopee.com.br/8VBP1CT2WH",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259z-mtw2ru7mwdtsb3",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-8259z-mtw2ru7mwdtsb3"
-      ],
-      "vendas": 15,
-      "avaliacao": "4.7",
-      "desconto_percentual": 33,
-      "coletado_em": "2026-12-19T15:40:19.768Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "23096950812",
-      "titulo": "Chapa de Hambúrguer Profissional com Prensa 30x60 Inox á Gás 2Q Chapeira Lanche Bifes Porções",
-      "preco": "159.8",
-      "preco_formatado": "R$ 159,80",
-      "link": "https://s.shopee.com.br/8AYYcaUJCF",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257s-murqrilmp3i918",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-8257s-murqrilmp3i918"
-      ],
-      "vendas": 258,
-      "avaliacao": "4.8",
-      "desconto_percentual": 11,
-      "coletado_em": "2026-12-19T15:40:19.768Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "54619303745",
-      "titulo": "Conjunto de 4 jogos americanos de Natal para decoração de mesa festiva",
-      "preco": "45.06",
-      "preco_formatado": "R$ 45,06",
-      "link": "https://s.shopee.com.br/80F8QHUwXC",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259r-mucy3xfzamme71",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-8259r-mucy3xfzamme71"
-      ],
-      "vendas": 234,
-      "avaliacao": "4.4",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:19.768Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "56171074958",
-      "titulo": "Macaco Hidráulico Jacaré Tipo Garrafa 3,0 Toneladas Carro",
-      "preco": "64.99",
-      "preco_formatado": "R$ 64,99",
-      "link": "https://s.shopee.com.br/907fc7R8VQ",
-      "imagem": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpgb25ri80439",
-      "imagens": [
-        "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpgb25ri80439"
-      ],
-      "vendas": 246,
-      "avaliacao": "4.7",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:19.768Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "58219283002",
-      "titulo": "Almofadas Retangular Laço Natal Decoração Super Elegante",
-      "preco": "48.9",
-      "preco_formatado": "R$ 48,90",
-      "link": "https://s.shopee.com.br/7VIqES1wcq",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mtpm0s47ioldcf",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820le-mtpm0s47ioldcf"
-      ],
-      "vendas": 418,
-      "avaliacao": "4.9",
-      "desconto_percentual": 46,
-      "coletado_em": "2026-12-19T15:40:19.768Z",
+      "coletado_em": "2026-12-19T20:00:20.179Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -337,7 +81,311 @@
       "vendas": 10,
       "avaliacao": "5",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:21.169Z",
+      "coletado_em": "2026-12-19T20:00:20.179Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "58268938780",
+      "titulo": "kit Canecas de Vidro Resistente Duralex Aspen 300ml",
+      "preco": "25.74",
+      "preco_formatado": "R$ 25,74",
+      "link": "https://s.shopee.com.br/60U42bcYac",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lw-mtvpbhhoqzuo5c",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134201-820lw-mtvpbhhoqzuo5c"
+      ],
+      "vendas": 90,
+      "avaliacao": "4.8",
+      "desconto_percentual": 34,
+      "coletado_em": "2026-12-19T20:00:20.179Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "17589870782",
+      "titulo": "Macaquinho Manga Longa Suplex Poliamida Verão Com Ziper",
+      "preco": "39.11",
+      "preco_formatado": "R$ 39,11",
+      "link": "https://s.shopee.com.br/6AnUEubvFf",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-uvehpbsdgzjv5a",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134201-22110-uvehpbsdgzjv5a"
+      ],
+      "vendas": 12,
+      "avaliacao": "4.7",
+      "desconto_percentual": 18,
+      "coletado_em": "2026-12-19T20:00:20.179Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "22298834279",
+      "titulo": "Churrasqueira para Espetinho Profissional Grande 1 Metro Com Duas Grelhas Churrasqueira Reforçada",
+      "preco": "1033.5",
+      "preco_formatado": "R$ 1.033,50",
+      "link": "https://s.shopee.com.br/70MbERYkYq",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mq3hw9vly96rcc",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820m4-mq3hw9vly96rcc"
+      ],
+      "vendas": 33,
+      "avaliacao": "4.8",
+      "desconto_percentual": 35,
+      "coletado_em": "2026-12-19T20:00:20.179Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "22892929307",
+      "titulo": "Vestido Femino Longo Empina Bumbum Vestido Cruzado Casual Tecido Elegante Festa",
+      "preco": "49.99",
+      "preco_formatado": "R$ 49,99",
+      "link": "https://s.shopee.com.br/7Ag1QkY7Dt",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mlsg9ad98n443a",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lc-mlsg9ad98n443a"
+      ],
+      "vendas": 4,
+      "avaliacao": "4.8",
+      "desconto_percentual": 44,
+      "coletado_em": "2026-12-19T20:00:20.179Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "23299651296",
+      "titulo": "Garrafa Térmica 1200ml BTS 2.0 Edição Especia",
+      "preco": "39.99",
+      "preco_formatado": "R$ 39,99",
+      "link": "https://s.shopee.com.br/6fjkppa1Eo",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mrkmai3usxs51d",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820m1-mrkmai3usxs51d"
+      ],
+      "vendas": 277,
+      "avaliacao": "4.8",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-19T20:00:20.179Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "22198020270",
+      "titulo": "Árvore de Natal Pinheiro Verde 60cm ou 120 cm  com 50 e 100 Galhos",
+      "preco": "24.99",
+      "preco_formatado": "R$ 24,99",
+      "link": "https://s.shopee.com.br/6q3B28ZNtr",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mtfhcncjw7b61e",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820mc-mtfhcncjw7b61e"
+      ],
+      "vendas": 44,
+      "avaliacao": "4.5",
+      "desconto_percentual": 42,
+      "coletado_em": "2026-12-19T20:00:20.179Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "40284836189",
+      "titulo": "Árvore de Natal 1,20m Kit Completo 121 Enfeites Pinheiro Verde Decorado Natalino Premium",
+      "preco": "78.9",
+      "preco_formatado": "R$ 78,90",
+      "link": "https://s.shopee.com.br/7fcI1fWDD2",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mto311tdw7pf20",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lc-mto311tdw7pf20"
+      ],
+      "vendas": 1755,
+      "avaliacao": "4.6",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-19T20:00:20.180Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "46567801598",
+      "titulo": "Petisqueira de Madeira Natalina Pinheiro com Divisões Personalizada - Tábua de Frios Natal",
+      "preco": "39",
+      "preco_formatado": "R$ 39,00",
+      "link": "https://s.shopee.com.br/7pviDyVZs5",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820ld-mutyljaze9s05b",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134201-820ld-mutyljaze9s05b"
+      ],
+      "vendas": 4,
+      "avaliacao": "4.9",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-19T20:00:20.180Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "58250147016",
+      "titulo": "Kit com 10 Taças de Champanhe /  Espumante Acrílico -  Transparente Com Borda Dourada - Obs:  Liso, sem personalização",
+      "preco": "49.9",
+      "preco_formatado": "R$ 49,90",
+      "link": "https://s.shopee.com.br/7KzRd3XTt0",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfgg3ffm68061",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfgg3ffm68061"
+      ],
+      "vendas": 107,
+      "avaliacao": "4.9",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-19T20:00:20.180Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "22294310558",
+      "titulo": "Maquina Cafeteira Philips Walita serie 1220 Expresso Italiana Automática com Moedor",
+      "preco": "3300",
+      "preco_formatado": "R$ 3.300,00",
+      "link": "https://s.shopee.com.br/7VIrpMWqY3",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwj-md4pwehwqwop43",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134201-7rdwj-md4pwehwqwop43"
+      ],
+      "vendas": 0,
+      "avaliacao": "4.9",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-19T20:00:20.180Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "46868561309",
+      "titulo": "Kit 100 Bolas Natal Com Estrela Brinde Ponteira Flor Enfeite  Decoração Árvore Mista OU KIT Com 50 Bolinhas",
+      "preco": "69.98",
+      "preco_formatado": "R$ 69,98",
+      "link": "https://s.shopee.com.br/8KryotTfrE",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218"
+      ],
+      "vendas": 436,
+      "avaliacao": "4.9",
+      "desconto_percentual": 44,
+      "coletado_em": "2026-12-19T20:00:20.180Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "58062791146",
+      "titulo": "Um Conjunto De Luzes De Corda De Cortina LED Para Janela Alimentada Por Bateria Com 8 Modos , Luz De Fada Quarto , Festa",
+      "preco": "34.94",
+      "preco_formatado": "R$ 34,94",
+      "link": "https://s.shopee.com.br/8VBP1CT2WH",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259z-mtw2ru7mwdtsb3",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134201-8259z-mtw2ru7mwdtsb3"
+      ],
+      "vendas": 15,
+      "avaliacao": "4.7",
+      "desconto_percentual": 33,
+      "coletado_em": "2026-12-19T20:00:20.180Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "54619303745",
+      "titulo": "Conjunto de 4 jogos americanos de Natal para decoração de mesa festiva",
+      "preco": "45.06",
+      "preco_formatado": "R$ 45,06",
+      "link": "https://s.shopee.com.br/80F8QHUwXC",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259r-mucy3xfzamme71",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134201-8259r-mucy3xfzamme71"
+      ],
+      "vendas": 240,
+      "avaliacao": "4.4",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-19T20:00:20.180Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "23096950812",
+      "titulo": "Chapa de Hambúrguer Profissional com Prensa 30x60 Inox á Gás 2Q Chapeira Lanche Bifes Porções",
+      "preco": "159.8",
+      "preco_formatado": "R$ 159,80",
+      "link": "https://s.shopee.com.br/8AYYcaUJCF",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257s-murqrilmp3i918",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134201-8257s-murqrilmp3i918"
+      ],
+      "vendas": 246,
+      "avaliacao": "4.8",
+      "desconto_percentual": 11,
+      "coletado_em": "2026-12-19T20:00:20.180Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "56171074958",
+      "titulo": "Macaco Hidráulico Jacaré Tipo Garrafa 3,0 Toneladas Carro",
+      "preco": "64.99",
+      "preco_formatado": "R$ 64,99",
+      "link": "https://s.shopee.com.br/907fc7R8VQ",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpgb25ri80439",
+      "imagens": [
+        "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpgb25ri80439"
+      ],
+      "vendas": 267,
+      "avaliacao": "4.7",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-19T20:00:20.180Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "58219283002",
+      "titulo": "Almofadas Retangular Laço Natal Decoração Super Elegante",
+      "preco": "48.9",
+      "preco_formatado": "R$ 48,90",
+      "link": "https://s.shopee.com.br/7VIqES1wcq",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mtpm0s47ioldcf",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820le-mtpm0s47ioldcf"
+      ],
+      "vendas": 423,
+      "avaliacao": "4.9",
+      "desconto_percentual": 46,
+      "coletado_em": "2026-12-19T20:00:21.597Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "46560301686",
+      "titulo": "Comedouro e Bebedouro Automático para Gatos e Cães Premium 1L Jelplast",
+      "preco": "60.9",
+      "preco_formatado": "R$ 60,90",
+      "link": "https://s.shopee.com.br/7pvgigI9FK",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mo396acb8ttwdd",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820ma-mo396acb8ttwdd"
+      ],
+      "vendas": 134,
+      "avaliacao": "5",
+      "desconto_percentual": 6,
+      "coletado_em": "2026-12-19T20:00:21.597Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "51570117261",
+      "titulo": "Kit 2 Espátulas Borracheiro Chata 30cm Para Desmontar Pneus",
+      "preco": "30.99",
+      "preco_formatado": "R$ 30,99",
+      "link": "https://s.shopee.com.br/7VIqK4JPvE",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-muvs0tt6w4cn61",
+      "imagens": [
+        "https://cf.shopee.com.br/file/cn-11134207-820l4-muvs0tt6w4cn61"
+      ],
+      "vendas": 500,
+      "avaliacao": "4.9",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-19T20:00:21.597Z",
+      "fonte": "shopee-products-v2"
+    },
+    {
+      "id": "40034542434",
+      "titulo": "Kit de Petisqueira Vermelha Barca Barata de Plástico Resistente Frutas Salgadinhos Petiscos",
+      "preco": "18",
+      "preco_formatado": "R$ 18,00",
+      "link": "https://s.shopee.com.br/6q39WqLxHA",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mta0erxldama96",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820li-mta0erxldama96"
+      ],
+      "vendas": 121,
+      "avaliacao": "4.7",
+      "desconto_percentual": 10,
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -353,55 +401,7 @@
       "vendas": 43,
       "avaliacao": "4.9",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:21.169Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "46560301686",
-      "titulo": "Comedouro e Bebedouro Automático para Gatos e Cães Premium 1L Jelplast",
-      "preco": "60.9",
-      "preco_formatado": "R$ 60,90",
-      "link": "https://s.shopee.com.br/7pvgigI9FK",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mo396acb8ttwdd",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820ma-mo396acb8ttwdd"
-      ],
-      "vendas": 136,
-      "avaliacao": "5",
-      "desconto_percentual": 6,
-      "coletado_em": "2026-12-19T15:40:21.169Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "51570117261",
-      "titulo": "Kit 2 Espátulas Borracheiro Chata 30cm Para Desmontar Pneus",
-      "preco": "30.99",
-      "preco_formatado": "R$ 30,99",
-      "link": "https://s.shopee.com.br/7VIqK4JPvE",
-      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-muvs0tt6w4cn61",
-      "imagens": [
-        "https://cf.shopee.com.br/file/cn-11134207-820l4-muvs0tt6w4cn61"
-      ],
-      "vendas": 490,
-      "avaliacao": "4.9",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:21.169Z",
-      "fonte": "shopee-products-v2"
-    },
-    {
-      "id": "40034542434",
-      "titulo": "Kit de Petisqueira Vermelha Barca Barata de Plástico Resistente Frutas Salgadinhos Petiscos",
-      "preco": "18",
-      "preco_formatado": "R$ 18,00",
-      "link": "https://s.shopee.com.br/6q39WqLxHA",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mta0erxldama96",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820li-mta0erxldama96"
-      ],
-      "vendas": 97,
-      "avaliacao": "4.7",
-      "desconto_percentual": 10,
-      "coletado_em": "2026-12-19T15:40:21.169Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -414,10 +414,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e"
       ],
-      "vendas": 660,
+      "vendas": 658,
       "avaliacao": "4.9",
       "desconto_percentual": 46,
-      "coletado_em": "2026-12-19T15:40:21.169Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -430,10 +430,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lh-msn53tgvj952b7"
       ],
-      "vendas": 1771,
+      "vendas": 1744,
       "avaliacao": "4.9",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -446,10 +446,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-825b2-mt9dsyu1wcg234"
       ],
-      "vendas": 708,
+      "vendas": 706,
       "avaliacao": "3.5",
       "desconto_percentual": 46,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -462,10 +462,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lw-mpxs829vhqm8eb"
       ],
-      "vendas": 958,
+      "vendas": 979,
       "avaliacao": "4.7",
       "desconto_percentual": 49,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -478,10 +478,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820la-mvqdlzot454zcb"
       ],
-      "vendas": 872,
+      "vendas": 855,
       "avaliacao": "4.8",
       "desconto_percentual": 13,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -494,10 +494,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820mb-msv7hhk4hds754"
       ],
-      "vendas": 91,
+      "vendas": 80,
       "avaliacao": "4.7",
       "desconto_percentual": 50,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -513,7 +513,7 @@
       "vendas": 51,
       "avaliacao": "4.9",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -529,7 +529,7 @@
       "vendas": 1,
       "avaliacao": "4.9",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -542,10 +542,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-825b5-mgc7p41x8mbsa0"
       ],
-      "vendas": 379,
+      "vendas": 381,
       "avaliacao": "4.8",
       "desconto_percentual": 43,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -558,10 +558,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820m0-mtjyllntn5dte9"
       ],
-      "vendas": 308,
+      "vendas": 303,
       "avaliacao": "4.9",
       "desconto_percentual": 17,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -574,10 +574,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-81z1k-mf795ebs0buv1a"
       ],
-      "vendas": 16,
+      "vendas": 17,
       "avaliacao": "4.9",
       "desconto_percentual": 22,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -590,10 +590,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-821ex-mgn3mmnbrea5df"
       ],
-      "vendas": 516,
+      "vendas": 512,
       "avaliacao": "4.9",
       "desconto_percentual": 48,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -609,7 +609,7 @@
       "vendas": 8,
       "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -625,7 +625,7 @@
       "vendas": 30,
       "avaliacao": "4.8",
       "desconto_percentual": 41,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -638,10 +638,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820m9-mw4l3obz9f5t82"
       ],
-      "vendas": 14,
+      "vendas": 16,
       "avaliacao": "4.8",
       "desconto_percentual": 4,
-      "coletado_em": "2026-12-19T15:40:21.170Z",
+      "coletado_em": "2026-12-19T20:00:21.597Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -654,10 +654,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-8258e-mtpq3opfd3wq49"
       ],
-      "vendas": 809,
+      "vendas": 803,
       "avaliacao": "5",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.077Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -670,10 +670,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-7r98o-m7cs11pgc47g97"
       ],
-      "vendas": 183,
+      "vendas": 180,
       "avaliacao": "4.6",
       "desconto_percentual": 13,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.077Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -686,10 +686,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134201-820lf-mualkhulq0w004"
       ],
-      "vendas": 933,
+      "vendas": 893,
       "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -702,10 +702,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lx-mwvt3n79asjk73"
       ],
-      "vendas": 119,
+      "vendas": 103,
       "avaliacao": "4.7",
       "desconto_percentual": 34,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -718,10 +718,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820mg-mtzidcihks1vf6"
       ],
-      "vendas": 321,
+      "vendas": 322,
       "avaliacao": "4.9",
       "desconto_percentual": 63,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -737,7 +737,7 @@
       "vendas": 4,
       "avaliacao": "4.9",
       "desconto_percentual": 31,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -753,7 +753,7 @@
       "vendas": 86,
       "avaliacao": "4.9",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -766,10 +766,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lr-mu6c88t2x8n714"
       ],
-      "vendas": 899,
+      "vendas": 895,
       "avaliacao": "4.9",
       "desconto_percentual": 10,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -782,10 +782,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820mb-msy2xj8suolg25"
       ],
-      "vendas": 243,
+      "vendas": 256,
       "avaliacao": "4.9",
       "desconto_percentual": 42,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -801,7 +801,7 @@
       "vendas": 0,
       "avaliacao": "4.7",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -817,7 +817,7 @@
       "vendas": 75,
       "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -833,7 +833,7 @@
       "vendas": 44,
       "avaliacao": "4.6",
       "desconto_percentual": 25,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -846,10 +846,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820m7-mvt7jm0c39qba2"
       ],
-      "vendas": 102,
+      "vendas": 101,
       "avaliacao": "4.6",
       "desconto_percentual": 48,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -865,7 +865,7 @@
       "vendas": 62,
       "avaliacao": "4.8",
       "desconto_percentual": 12,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -878,10 +878,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820la-msvuv83m483q80"
       ],
-      "vendas": 66,
+      "vendas": 62,
       "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -894,10 +894,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-82622-mke9wwj86qknf0"
       ],
-      "vendas": 16,
+      "vendas": 17,
       "avaliacao": "5",
       "desconto_percentual": 23,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -910,10 +910,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lj-mvgmc0dzq7lv28"
       ],
-      "vendas": 1066,
+      "vendas": 970,
       "avaliacao": "4.9",
       "desconto_percentual": 7,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -926,10 +926,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpkimiv77d485"
       ],
-      "vendas": 290,
+      "vendas": 294,
       "avaliacao": "4.9",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -942,10 +942,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-824ht-mph9ky1623guba"
       ],
-      "vendas": 209,
+      "vendas": 213,
       "avaliacao": "4.9",
       "desconto_percentual": 53,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -958,10 +958,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-7rdw7-mch8ezqxjkxfd2"
       ],
-      "vendas": 286,
+      "vendas": 296,
       "avaliacao": "4.9",
       "desconto_percentual": 7,
-      "coletado_em": "2026-12-19T15:40:22.993Z",
+      "coletado_em": "2026-12-19T20:00:23.078Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -974,10 +974,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820m1-mw3db89j5ou985"
       ],
-      "vendas": 961,
+      "vendas": 1037,
       "avaliacao": "4.7",
       "desconto_percentual": 35,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.270Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -990,10 +990,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-82591-mslwh8f8szr61a"
       ],
-      "vendas": 257,
+      "vendas": 266,
       "avaliacao": "4.7",
       "desconto_percentual": 13,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.270Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1006,10 +1006,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820m6-mvhgr9ybcnb546"
       ],
-      "vendas": 195,
+      "vendas": 190,
       "avaliacao": "4.8",
       "desconto_percentual": 12,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1025,7 +1025,7 @@
       "vendas": 106,
       "avaliacao": "4.9",
       "desconto_percentual": 35,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1038,10 +1038,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820m3-ms4c1u5vebd0fe"
       ],
-      "vendas": 512,
+      "vendas": 479,
       "avaliacao": "4.9",
       "desconto_percentual": 65,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1054,10 +1054,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-82589-mw47wpmlmpl4d7"
       ],
-      "vendas": 467,
+      "vendas": 470,
       "avaliacao": "4.7",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1070,10 +1070,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-81z1k-me910y70d7nmf6"
       ],
-      "vendas": 543,
+      "vendas": 488,
       "avaliacao": "4.7",
       "desconto_percentual": 38,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1086,10 +1086,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820l4-mtfg8rgrfl6ra9"
       ],
-      "vendas": 113,
+      "vendas": 124,
       "avaliacao": "4.9",
       "desconto_percentual": 50,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1105,7 +1105,7 @@
       "vendas": 0,
       "avaliacao": "4.9",
       "desconto_percentual": 6,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1121,7 +1121,7 @@
       "vendas": 19,
       "avaliacao": "4.9",
       "desconto_percentual": 11,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1137,7 +1137,7 @@
       "vendas": 4,
       "avaliacao": "4.7",
       "desconto_percentual": 34,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1150,10 +1150,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lw-mubi8x4mkf7md2"
       ],
-      "vendas": 88,
+      "vendas": 92,
       "avaliacao": "5",
       "desconto_percentual": 12,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1166,10 +1166,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134275-8259w-mu8n01ne1ypu3a"
       ],
-      "vendas": 609,
+      "vendas": 579,
       "avaliacao": "4.6",
       "desconto_percentual": 55,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1185,7 +1185,7 @@
       "vendas": 8,
       "avaliacao": "5",
       "desconto_percentual": 35,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1201,7 +1201,7 @@
       "vendas": 78,
       "avaliacao": "4.7",
       "desconto_percentual": 12,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1217,7 +1217,7 @@
       "vendas": 34,
       "avaliacao": "4.9",
       "desconto_percentual": 17,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1233,7 +1233,7 @@
       "vendas": 5,
       "avaliacao": "5",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1246,10 +1246,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820ma-mruiyl5o5hj8dc"
       ],
-      "vendas": 2943,
+      "vendas": 2926,
       "avaliacao": "4.1",
       "desconto_percentual": 17,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1265,7 +1265,7 @@
       "vendas": 0,
       "avaliacao": "4.7",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1278,10 +1278,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820m4-mlin53jljy1166"
       ],
-      "vendas": 3989,
+      "vendas": 4014,
       "avaliacao": "4.8",
       "desconto_percentual": 21,
-      "coletado_em": "2026-12-19T15:40:24.366Z",
+      "coletado_em": "2026-12-19T20:00:24.271Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1294,10 +1294,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134201-820l9-mumxe9hfewozf3"
       ],
-      "vendas": 131,
+      "vendas": 134,
       "avaliacao": "4.6",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1310,10 +1310,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lp-mtjlbursvkzl97"
       ],
-      "vendas": 592,
+      "vendas": 615,
       "avaliacao": "4.8",
       "desconto_percentual": 40,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1326,10 +1326,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lx-mtia13qcn01vb8"
       ],
-      "vendas": 442,
+      "vendas": 445,
       "avaliacao": "4.8",
       "desconto_percentual": 62,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1342,10 +1342,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820l9-mlpf6wnnwr2cbc"
       ],
-      "vendas": 63,
+      "vendas": 65,
       "avaliacao": "4.8",
       "desconto_percentual": 38,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1361,7 +1361,7 @@
       "vendas": 181,
       "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1377,7 +1377,7 @@
       "vendas": 162,
       "avaliacao": "4.7",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1390,10 +1390,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820m8-mlfaxe7k2kg621"
       ],
-      "vendas": 54,
+      "vendas": 57,
       "avaliacao": "4.7",
       "desconto_percentual": 33,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1409,7 +1409,7 @@
       "vendas": 10,
       "avaliacao": "4.9",
       "desconto_percentual": 45,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1422,10 +1422,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820l4-mvqfcosd4r9f17"
       ],
-      "vendas": 329,
+      "vendas": 314,
       "avaliacao": "4.9",
       "desconto_percentual": 62,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1438,10 +1438,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820md-mttl4dpsan7n5e"
       ],
-      "vendas": 944,
+      "vendas": 905,
       "avaliacao": "4.8",
       "desconto_percentual": 33,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1454,10 +1454,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-81z1k-me7jhbi32byad0"
       ],
-      "vendas": 33436,
+      "vendas": 33292,
       "avaliacao": "4.8",
       "desconto_percentual": 30,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1473,7 +1473,7 @@
       "vendas": 68,
       "avaliacao": "4.9",
       "desconto_percentual": 30,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1486,10 +1486,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd"
       ],
-      "vendas": 1618,
+      "vendas": 1702,
       "avaliacao": "4.9",
       "desconto_percentual": 33,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1502,10 +1502,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820mc-mw1s4jdfxszle0"
       ],
-      "vendas": 161,
+      "vendas": 178,
       "avaliacao": "4.7",
       "desconto_percentual": 29,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1518,10 +1518,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lq-mvguqepvpgqqc8"
       ],
-      "vendas": 1100,
+      "vendas": 1129,
       "avaliacao": "5",
       "desconto_percentual": 54,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1537,7 +1537,7 @@
       "vendas": 2,
       "avaliacao": "4.9",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1553,7 +1553,7 @@
       "vendas": 5,
       "avaliacao": "5",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1569,7 +1569,7 @@
       "vendas": 11,
       "avaliacao": "4.7",
       "desconto_percentual": 31,
-      "coletado_em": "2026-12-19T15:40:25.631Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1582,10 +1582,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lh-mppfnenpi60y4d"
       ],
-      "vendas": 295,
+      "vendas": 303,
       "avaliacao": "4.8",
       "desconto_percentual": 21,
-      "coletado_em": "2026-12-19T15:40:25.632Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     },
     {
@@ -1598,10 +1598,10 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lh-msabubf574lg7e"
       ],
-      "vendas": 103,
+      "vendas": 104,
       "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-19T15:40:25.632Z",
+      "coletado_em": "2026-12-19T20:00:25.534Z",
       "fonte": "shopee-products-v2"
     }
   ]
