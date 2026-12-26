@@ -1,13 +1,13 @@
 {
-  "gerado_em": "2026-12-26T16:45:03.194Z",
+  "gerado_em": "2026-12-26T20:36:00.613Z",
   "total": 100,
   "contagem_por_nicho": {
-    "geral": 40,
-    "pets": 11,
-    "moda": 9,
-    "casa": 22,
+    "geral": 41,
+    "pets": 10,
+    "moda": 8,
+    "casa": 21,
     "eletronicos": 12,
-    "ferramentas": 4,
+    "ferramentas": 6,
     "beleza": 2
   },
   "ofertas": [
@@ -24,10 +24,10 @@
       "vendas": 0,
       "avaliacao": "0",
       "desconto_percentual": 10,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "54619303745",
@@ -39,13 +39,13 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-8259r-mucy3xfzamme71"
       ],
-      "vendas": 236,
+      "vendas": 231,
       "avaliacao": "4.5",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "pets",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "42334074087",
@@ -57,31 +57,31 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lk-mszm54432whw99"
       ],
-      "vendas": 137,
+      "vendas": 128,
       "avaliacao": "4.9",
       "desconto_percentual": 41,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "17589870782",
-      "titulo": "Macaquinho Manga Longa Suplex Poliamida Verão Com Ziper",
-      "preco": "39.11",
-      "preco_formatado": "R$ 39,11",
-      "link": "https://s.shopee.com.br/70Miep9fMZ",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-uvehpbsdgzjv5a",
+      "id": "21598313618",
+      "titulo": "Árvore de Natal 150cm 350 Galhos Pinheiro Canadense Tradicional",
+      "preco": "79.9",
+      "preco_formatado": "R$ 79,90",
+      "link": "https://s.shopee.com.br/7VIzFk7lLg",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mv3xg200p3wi24",
       "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-22110-uvehpbsdgzjv5a"
+        "https://cf.shopee.com.br/file/br-11134207-820mg-mv3xg200p3wi24"
       ],
-      "vendas": 14,
-      "avaliacao": "4.7",
-      "desconto_percentual": 18,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
+      "vendas": 601,
+      "avaliacao": "4.9",
+      "desconto_percentual": 27,
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "22892929307",
@@ -96,82 +96,10 @@
       "vendas": 6,
       "avaliacao": "4.8",
       "desconto_percentual": 44,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "moda",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
-    },
-    {
-      "id": "58268938780",
-      "titulo": "kit Canecas de Vidro Resistente Duralex Aspen 300ml",
-      "preco": "25.74",
-      "preco_formatado": "R$ 25,74",
-      "link": "https://s.shopee.com.br/7KzZ3R8Ogf",
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lw-mtvpbhhoqzuo5c",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134201-820lw-mtvpbhhoqzuo5c"
-      ],
-      "vendas": 80,
-      "avaliacao": "4.8",
-      "desconto_percentual": 34,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
-    },
-    {
-      "id": "22298834279",
-      "titulo": "Churrasqueira para Espetinho Profissional Grande 1 Metro Com Duas Grelhas Churrasqueira Reforçada",
-      "preco": "1033.5",
-      "preco_formatado": "R$ 1.033,50",
-      "link": "https://s.shopee.com.br/7pvpeM6Ufm",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mq3hw9vly96rcc",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820m4-mq3hw9vly96rcc"
-      ],
-      "vendas": 34,
-      "avaliacao": "4.8",
-      "desconto_percentual": 35,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "pets",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
-    },
-    {
-      "id": "21598313618",
-      "titulo": "Árvore de Natal 150cm 350 Galhos Pinheiro Canadense Tradicional",
-      "preco": "79.9",
-      "preco_formatado": "R$ 79,90",
-      "link": "https://s.shopee.com.br/7VIzFk7lLg",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mv3xg200p3wi24",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820mg-mv3xg200p3wi24"
-      ],
-      "vendas": 616,
-      "avaliacao": "4.9",
-      "desconto_percentual": 27,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
-    },
-    {
-      "id": "20098142797",
-      "titulo": "Alforge Bolsa Mala Universal De Tanque Da Moto Com Imã",
-      "preco": "62.56",
-      "preco_formatado": "R$ 62,56",
-      "link": "https://s.shopee.com.br/7fcPS3780l",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9ih2vq5axhea6",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-7r98o-m9ih2vq5axhea6"
-      ],
-      "vendas": 781,
-      "avaliacao": "4.9",
-      "desconto_percentual": 9,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "moda",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "58213233379",
@@ -183,85 +111,85 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820ld-mpwueir89x4w63"
       ],
-      "vendas": 357,
+      "vendas": 334,
       "avaliacao": "4.9",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "23096950812",
-      "titulo": "Chapa de Hambúrguer Profissional com Prensa 30x60 Inox á Gás 2Q Chapeira Lanche Bifes Porções",
-      "preco": "159.9",
-      "preco_formatado": "R$ 159,90",
-      "link": "https://s.shopee.com.br/5qAlGgE6jS",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257s-murqrilmp3i918",
+      "id": "22298834279",
+      "titulo": "Churrasqueira para Espetinho Profissional Grande 1 Metro Com Duas Grelhas Churrasqueira Reforçada",
+      "preco": "1033.5",
+      "preco_formatado": "R$ 1.033,50",
+      "link": "https://s.shopee.com.br/7pvpeM6Ufm",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mq3hw9vly96rcc",
       "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-8257s-murqrilmp3i918"
+        "https://cf.shopee.com.br/file/br-11134207-820m4-mq3hw9vly96rcc"
       ],
-      "vendas": 172,
+      "vendas": 30,
       "avaliacao": "4.8",
-      "desconto_percentual": 11,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
+      "desconto_percentual": 35,
+      "coletado_em": "2026-12-26T20:35:55.269Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "pets",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "17589870782",
+      "titulo": "Macaquinho Manga Longa Suplex Poliamida Verão Com Ziper",
+      "preco": "39.11",
+      "preco_formatado": "R$ 39,11",
+      "link": "https://s.shopee.com.br/70Miep9fMZ",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-uvehpbsdgzjv5a",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134201-22110-uvehpbsdgzjv5a"
+      ],
+      "vendas": 13,
+      "avaliacao": "4.7",
+      "desconto_percentual": 18,
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "23291541061",
-      "titulo": "Chinelo nuvem sandália slide ortopédico Confortável com secagem rápida",
-      "preco": "24.9",
-      "preco_formatado": "R$ 24,90",
-      "link": "https://s.shopee.com.br/6L71rbCCid",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mu3wi92xqkn5d9",
+      "id": "20098142797",
+      "titulo": "Alforge Bolsa Mala Universal De Tanque Da Moto Com Imã",
+      "preco": "62.56",
+      "preco_formatado": "R$ 62,56",
+      "link": "https://s.shopee.com.br/7fcPS3780l",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9ih2vq5axhea6",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lr-mu3wi92xqkn5d9"
+        "https://cf.shopee.com.br/file/br-11134207-7r98o-m9ih2vq5axhea6"
       ],
-      "vendas": 86,
-      "avaliacao": "4.6",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
+      "vendas": 772,
+      "avaliacao": "4.9",
+      "desconto_percentual": 9,
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "moda",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "58252183904",
-      "titulo": "Painel Completo Cg Titan 150 2004 2008 Es Velocímetro Chicote Fiação Modelo Original Com Hodometro",
-      "preco": "84.89",
-      "preco_formatado": "R$ 84,89",
-      "link": "https://s.shopee.com.br/5frL4NEk4R",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhutfsfaap6u87",
+      "id": "58268938780",
+      "titulo": "kit Canecas de Vidro Resistente Duralex Aspen 300ml",
+      "preco": "25.74",
+      "preco_formatado": "R$ 25,74",
+      "link": "https://s.shopee.com.br/7KzZ3R8Ogf",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lw-mtvpbhhoqzuo5c",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-81z1k-mhutfsfaap6u87"
+        "https://cf.shopee.com.br/file/br-11134201-820lw-mtvpbhhoqzuo5c"
       ],
-      "vendas": 57,
-      "avaliacao": "4.9",
-      "desconto_percentual": 39,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
+      "vendas": 77,
+      "avaliacao": "4.8",
+      "desconto_percentual": 34,
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
-    },
-    {
-      "id": "23299651296",
-      "titulo": "Garrafa Térmica 1200ml BTS 2.0 Edição Especia",
-      "preco": "39.99",
-      "preco_formatado": "R$ 39,99",
-      "link": "https://s.shopee.com.br/60UBSzDTOX",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mrkmai3usxs51d",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820m1-mrkmai3usxs51d"
-      ],
-      "vendas": 265,
-      "avaliacao": "4.8",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:56.258Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "47209648402",
@@ -276,10 +204,10 @@
       "vendas": 5,
       "avaliacao": "4.8",
       "desconto_percentual": 10,
-      "coletado_em": "2026-12-26T16:44:56.259Z",
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "58267111361",
@@ -291,13 +219,67 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-825a9-mseouzfrggsn4c"
       ],
-      "vendas": 40,
+      "vendas": 42,
       "avaliacao": "4.9",
       "desconto_percentual": 10,
-      "coletado_em": "2026-12-26T16:44:56.259Z",
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "pets",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "58252183904",
+      "titulo": "Painel Completo Cg Titan 150 2004 2008 Es Velocímetro Chicote Fiação Modelo Original Com Hodometro",
+      "preco": "84.89",
+      "preco_formatado": "R$ 84,89",
+      "link": "https://s.shopee.com.br/5frL4NEk4R",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhutfsfaap6u87",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-81z1k-mhutfsfaap6u87"
+      ],
+      "vendas": 59,
+      "avaliacao": "4.9",
+      "desconto_percentual": 39,
+      "coletado_em": "2026-12-26T20:35:55.269Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "23299651296",
+      "titulo": "Garrafa Térmica 1200ml BTS 2.0 Edição Especia",
+      "preco": "39.99",
+      "preco_formatado": "R$ 39,99",
+      "link": "https://s.shopee.com.br/60UBSzDTOX",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mrkmai3usxs51d",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820m1-mrkmai3usxs51d"
+      ],
+      "vendas": 267,
+      "avaliacao": "4.8",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:55.269Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "casa",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "23096950812",
+      "titulo": "Chapa de Hambúrguer Profissional com Prensa 30x60 Inox á Gás 2Q Chapeira Lanche Bifes Porções",
+      "preco": "159.9",
+      "preco_formatado": "R$ 159,90",
+      "link": "https://s.shopee.com.br/5qAlGgE6jS",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257s-murqrilmp3i918",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134201-8257s-murqrilmp3i918"
+      ],
+      "vendas": 158,
+      "avaliacao": "4.8",
+      "desconto_percentual": 11,
+      "coletado_em": "2026-12-26T20:35:55.269Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "23493174538",
@@ -309,13 +291,31 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lw-mpxs829vhqm8eb"
       ],
-      "vendas": 971,
+      "vendas": 973,
       "avaliacao": "4.7",
       "desconto_percentual": 51,
-      "coletado_em": "2026-12-26T16:44:56.259Z",
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "23291541061",
+      "titulo": "Chinelo nuvem sandália slide ortopédico Confortável com secagem rápida",
+      "preco": "24.9",
+      "preco_formatado": "R$ 24,90",
+      "link": "https://s.shopee.com.br/6L71rbCCid",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mu3wi92xqkn5d9",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lr-mu3wi92xqkn5d9"
+      ],
+      "vendas": 86,
+      "avaliacao": "4.6",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:55.269Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "moda",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "46219244453",
@@ -327,13 +327,13 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134201-820m2-mwxcoj6qvshu3b"
       ],
-      "vendas": 700,
+      "vendas": 661,
       "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:56.259Z",
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "18008752710",
@@ -348,64 +348,10 @@
       "vendas": 0,
       "avaliacao": "4.7",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:56.259Z",
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
-    },
-    {
-      "id": "49110513000",
-      "titulo": "Colcha Lençol Babado Casal Queen 03 Peças Hipercal Toque de Algodão - Completo + Fronha",
-      "preco": "49.99",
-      "preco_formatado": "R$ 49,99",
-      "link": "https://s.shopee.com.br/9fNTpizVxL",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mwvt3n79asjk73",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lx-mwvt3n79asjk73"
-      ],
-      "vendas": 44,
-      "avaliacao": "4.7",
-      "desconto_percentual": 38,
-      "coletado_em": "2026-12-26T16:44:56.259Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
-    },
-    {
-      "id": "58250147016",
-      "titulo": "Kit com 10 Taças de Champanhe /  Espumante Acrílico -  Transparente Com Borda Dourada - Obs:  Liso, sem personalização",
-      "preco": "49.9",
-      "preco_formatado": "R$ 49,90",
-      "link": "https://s.shopee.com.br/2BHStwwreD",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfgg3ffm68061",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfgg3ffm68061"
-      ],
-      "vendas": 111,
-      "avaliacao": "4.9",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
-    },
-    {
-      "id": "22198020270",
-      "titulo": "Árvore de Natal Pinheiro Verde 60cm ou 120 cm  com 50 e 100 Galhos",
-      "preco": "24.99",
-      "preco_formatado": "R$ 24,99",
-      "link": "https://s.shopee.com.br/8Ks6FHDWl0",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mtfhcncjw7b61e",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820mc-mtfhcncjw7b61e"
-      ],
-      "vendas": 36,
-      "avaliacao": "4.5",
-      "desconto_percentual": 42,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "58062791146",
@@ -420,10 +366,28 @@
       "vendas": 9,
       "avaliacao": "4.7",
       "desconto_percentual": 33,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
+      "coletado_em": "2026-12-26T20:35:55.269Z",
       "fonte": "shopee-products-v2",
       "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "49110513000",
+      "titulo": "Colcha Lençol Babado Casal Queen 03 Peças Hipercal Toque de Algodão - Completo + Fronha",
+      "preco": "49.99",
+      "preco_formatado": "R$ 49,99",
+      "link": "https://s.shopee.com.br/9fNTpizVxL",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mwvt3n79asjk73",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lx-mwvt3n79asjk73"
+      ],
+      "vendas": 40,
+      "avaliacao": "4.7",
+      "desconto_percentual": 38,
+      "coletado_em": "2026-12-26T20:35:56.475Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "casa",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "58267719064",
@@ -438,10 +402,28 @@
       "vendas": 29,
       "avaliacao": "4.7",
       "desconto_percentual": 50,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
       "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "22198020270",
+      "titulo": "Árvore de Natal Pinheiro Verde 60cm ou 120 cm  com 50 e 100 Galhos",
+      "preco": "24.99",
+      "preco_formatado": "R$ 24,99",
+      "link": "https://s.shopee.com.br/8Ks6FHDWl0",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mtfhcncjw7b61e",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820mc-mtfhcncjw7b61e"
+      ],
+      "vendas": 35,
+      "avaliacao": "4.5",
+      "desconto_percentual": 42,
+      "coletado_em": "2026-12-26T20:35:56.475Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "56268421836",
@@ -453,13 +435,13 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820m0-mtjyllntn5dte9"
       ],
-      "vendas": 300,
+      "vendas": 294,
       "avaliacao": "4.9",
       "desconto_percentual": 17,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
       "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "46560301686",
@@ -471,49 +453,13 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820ma-mo396acb8ttwdd"
       ],
-      "vendas": 140,
+      "vendas": 142,
       "avaliacao": "5",
       "desconto_percentual": 6,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
       "nicho": "pets",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
-    },
-    {
-      "id": "58215216165",
-      "titulo": "Suporte De Cabeça P/ Celular - Meudome",
-      "preco": "163.9",
-      "preco_formatado": "R$ 163,90",
-      "link": "https://s.shopee.com.br/6q3ISWJEnp",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-msu4hn6eq8li0e",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820ma-msu4hn6eq8li0e"
-      ],
-      "vendas": 38,
-      "avaliacao": "4.9",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
-    },
-    {
-      "id": "57717240116",
-      "titulo": "Árvore de Natal 1,50cm 400 Galhos Pinheiro Verde Resistente Desmontável Pé de Ferro e Plástico",
-      "preco": "65.9",
-      "preco_formatado": "R$ 65,90",
-      "link": "https://s.shopee.com.br/907n2VAzPC",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-msn53tgvj952b7",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lh-msn53tgvj952b7"
-      ],
-      "vendas": 1391,
-      "avaliacao": "4.9",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "23194409380",
@@ -525,31 +471,49 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820mb-msy2xj8suolg25"
       ],
-      "vendas": 338,
+      "vendas": 351,
       "avaliacao": "4.9",
       "desconto_percentual": 42,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
       "nicho": "pets",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "49368850144",
-      "titulo": "Copo Térmico 473ml GTA VI",
-      "preco": "49.95",
-      "preco_formatado": "R$ 49,95",
-      "link": "https://s.shopee.com.br/9ARDEoAM4F",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mtzidcihks1vf6",
+      "id": "57717240116",
+      "titulo": "Árvore de Natal 1,50cm 400 Galhos Pinheiro Verde Resistente Desmontável Pé de Ferro e Plástico",
+      "preco": "65.9",
+      "preco_formatado": "R$ 65,90",
+      "link": "https://s.shopee.com.br/907n2VAzPC",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-msn53tgvj952b7",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820mg-mtzidcihks1vf6"
+        "https://cf.shopee.com.br/file/br-11134207-820lh-msn53tgvj952b7"
       ],
-      "vendas": 318,
+      "vendas": 1342,
       "avaliacao": "4.9",
-      "desconto_percentual": 62,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
-      "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.193Z"
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "58215216165",
+      "titulo": "Suporte De Cabeça P/ Celular - Meudome",
+      "preco": "163.9",
+      "preco_formatado": "R$ 163,90",
+      "link": "https://s.shopee.com.br/6q3ISWJEnp",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-msu4hn6eq8li0e",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820ma-msu4hn6eq8li0e"
+      ],
+      "vendas": 33,
+      "avaliacao": "4.9",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:56.475Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "eletronicos",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "58216601427",
@@ -561,13 +525,31 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820m3-ms4c1u5vebd0fe"
       ],
-      "vendas": 355,
+      "vendas": 345,
       "avaliacao": "4.9",
       "desconto_percentual": 65,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
       "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "49368850144",
+      "titulo": "Copo Térmico 473ml GTA VI",
+      "preco": "49.95",
+      "preco_formatado": "R$ 49,95",
+      "link": "https://s.shopee.com.br/9ARDEoAM4F",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mtzidcihks1vf6",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820mg-mtzidcihks1vf6"
+      ],
+      "vendas": 317,
+      "avaliacao": "4.9",
+      "desconto_percentual": 62,
+      "coletado_em": "2026-12-26T20:35:56.475Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "casa",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "58271764790",
@@ -579,13 +561,13 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lu-muvozdpbg6ipb3"
       ],
-      "vendas": 104,
+      "vendas": 109,
       "avaliacao": "4.8",
       "desconto_percentual": 37,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "58215800426",
@@ -597,103 +579,13 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e"
       ],
-      "vendas": 630,
+      "vendas": 624,
       "avaliacao": "4.9",
       "desconto_percentual": 46,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
       "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "22199407844",
-      "titulo": "Cheirinho para Carro Árabe  Aromatizante Automotivo 10mlIdeal para Uber | Escolha Aroma",
-      "preco": "19.8",
-      "preco_formatado": "R$ 19,80",
-      "link": "https://s.shopee.com.br/5LEUflOwqe",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mlin53jljy1166",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820m4-mlin53jljy1166"
-      ],
-      "vendas": 3937,
-      "avaliacao": "4.8",
-      "desconto_percentual": 21,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "22593832886",
-      "titulo": "Churrasqueira portátil, desmontável Portátil 6 peças em Alumínio Fundido",
-      "preco": "199.99",
-      "preco_formatado": "R$ 199,99",
-      "link": "https://s.shopee.com.br/8fUwdtCG56",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7cs11pgc47g97",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-7r98o-m7cs11pgc47g97"
-      ],
-      "vendas": 173,
-      "avaliacao": "4.6",
-      "desconto_percentual": 13,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "20298138939",
-      "titulo": "Paralama Traseiro Titan 150 2009 até 2013 Titan 150 Mix Todas Fan 150 Esi 2009 a 2013",
-      "preco": "78.4",
-      "preco_formatado": "R$ 78,40",
-      "link": "https://s.shopee.com.br/6fjsGDJs8m",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ab-mu27c7ozv5dy1a",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-825ab-mu27c7ozv5dy1a"
-      ],
-      "vendas": 107,
-      "avaliacao": "4.9",
-      "desconto_percentual": 2,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58219536053",
-      "titulo": "Árvore de Natal Luxo 1,50 1,80 2,10m Decoração Natalina Pinheiro Tradicional",
-      "preco": "119.99",
-      "preco_formatado": "R$ 119,99",
-      "link": "https://s.shopee.com.br/4B2XHccBlh",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ac-mtslmcy9fvuvcd",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-825ac-mtslmcy9fvuvcd"
-      ],
-      "vendas": 32,
-      "avaliacao": "4.6",
-      "desconto_percentual": 25,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "pets",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "19398331476",
-      "titulo": "Varal 60/40 Clips Inox Prendedores Roupa Bebe Calcinha Cueca Dobrável Inox",
-      "preco": "30.89",
-      "preco_formatado": "R$ 30,89",
-      "link": "https://s.shopee.com.br/7fcPS3G474",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg225g1xllacaf",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-81z1k-mg225g1xllacaf"
-      ],
-      "vendas": 2784,
-      "avaliacao": "4.9",
-      "desconto_percentual": 49,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "moda",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "22099487979",
@@ -705,85 +597,31 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lw-moa4eh3e81kza4"
       ],
-      "vendas": 138,
+      "vendas": 130,
       "avaliacao": "4.7",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "45700264946",
-      "titulo": "Decorações De Natal Para Casa Papai Noel Boneca De Pelúcia 30cm Navidad Festa Decoração Enfeites Presente De Ano Novo",
-      "preco": "60",
-      "preco_formatado": "R$ 60,00",
-      "link": "https://s.shopee.com.br/3g6Gghe5mY",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mgc7p41x8mbsa0",
+      "id": "58219536053",
+      "titulo": "Árvore de Natal Luxo 1,50 1,80 2,10m Decoração Natalina Pinheiro Tradicional",
+      "preco": "119.99",
+      "preco_formatado": "R$ 119,99",
+      "link": "https://s.shopee.com.br/4B2XHccBlh",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ac-mtslmcy9fvuvcd",
       "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-825b5-mgc7p41x8mbsa0"
+        "https://cf.shopee.com.br/file/sg-11134201-825ac-mtslmcy9fvuvcd"
       ],
-      "vendas": 383,
-      "avaliacao": "4.8",
-      "desconto_percentual": 43,
-      "coletado_em": "2026-12-26T16:44:57.816Z",
+      "vendas": 30,
+      "avaliacao": "4.6",
+      "desconto_percentual": 25,
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
-      "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "22196257380",
-      "titulo": "Filtro Ar Esportivo Lavavel Titan Fan125 150 Bros Xre190 Pop *SEM MOLDURA*",
-      "preco": "48.9",
-      "preco_formatado": "R$ 48,90",
-      "link": "https://s.shopee.com.br/9fNTpjLeP0",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5imoup7owqa67",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-7r98o-m5imoup7owqa67"
-      ],
-      "vendas": 564,
-      "avaliacao": "4.8",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:59.173Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "22999649181",
-      "titulo": "Bolsa De Ferramentas Impermeável Mala Para Ferramentas Maleta Reforçada Multifuncional Eletricista Mecânico Uso Geral",
-      "preco": "69.89",
-      "preco_formatado": "R$ 69,89",
-      "link": "https://s.shopee.com.br/4B2YtpIhfi",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mr05ppguqt505b",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lv-mr05ppguqt505b"
-      ],
-      "vendas": 189,
-      "avaliacao": "4.9",
-      "desconto_percentual": 12,
-      "coletado_em": "2026-12-26T16:44:59.173Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "moda",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58213985433",
-      "titulo": "Kit Colcha Casal Box 3 Peças Toque de Algodão Macio Luxo Premium + 2 Fronhas *Oferta",
-      "preco": "51.99",
-      "preco_formatado": "R$ 51,99",
-      "link": "https://s.shopee.com.br/3BA05mfznP",
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820l7-mx1mklu5bpqa0c",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134201-820l7-mx1mklu5bpqa0c"
-      ],
-      "vendas": 757,
-      "avaliacao": "4.8",
-      "desconto_percentual": 13,
-      "coletado_em": "2026-12-26T16:44:59.173Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "nicho": "pets",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "20799891084",
@@ -795,67 +633,49 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820mc-mt8n740jz7k1d6"
       ],
-      "vendas": 57,
+      "vendas": 52,
       "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:59.173Z",
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
       "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "58217716573",
-      "titulo": "Bicicleta EléTrica DobráVel Para Adultos 9Cavalo, Pedal Tripulado, Compras Ao Ar Livre, Viagem Bicicleta Scooter EléTric",
-      "preco": "2269.88",
-      "preco_formatado": "R$ 2.269,88",
-      "link": "https://s.shopee.com.br/40j8hWJL0h",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-msuupcouf405c7",
+      "id": "45700264946",
+      "titulo": "Decorações De Natal Para Casa Papai Noel Boneca De Pelúcia 30cm Navidad Festa Decoração Enfeites Presente De Ano Novo",
+      "preco": "60",
+      "preco_formatado": "R$ 60,00",
+      "link": "https://s.shopee.com.br/3g6Gghe5mY",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mgc7p41x8mbsa0",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820l8-msuupcouf405c7"
+        "https://cf.shopee.com.br/file/sg-11134201-825b5-mgc7p41x8mbsa0"
       ],
-      "vendas": 228,
-      "avaliacao": "4.9",
-      "desconto_percentual": 58,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
+      "vendas": 373,
+      "avaliacao": "4.8",
+      "desconto_percentual": 43,
+      "coletado_em": "2026-12-26T20:35:56.475Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "casa",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "22593832886",
+      "titulo": "Churrasqueira portátil, desmontável Portátil 6 peças em Alumínio Fundido",
+      "preco": "199.99",
+      "preco_formatado": "R$ 199,99",
+      "link": "https://s.shopee.com.br/8fUwdtCG56",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7cs11pgc47g97",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-7r98o-m7cs11pgc47g97"
+      ],
+      "vendas": 178,
+      "avaliacao": "4.6",
+      "desconto_percentual": 13,
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58258955441",
-      "titulo": "Alicates Fertak Bico, Corte, Universal e Pressão — Avulso ou Kit 3 e 4 Peças",
-      "preco": "24.9",
-      "preco_formatado": "R$ 24,90",
-      "link": "https://s.shopee.com.br/5frL4NNgAk",
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lu-mw3arkywcsn43e",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134201-820lu-mw3arkywcsn43e"
-      ],
-      "vendas": 94,
-      "avaliacao": "4.8",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "ferramentas",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58220465797",
-      "titulo": "Kit Bola De Natal Personalizada Com Foto Enfeite Arvore Natalina Final De Ano Presente Lembrancinha",
-      "preco": "33.67",
-      "preco_formatado": "R$ 33,67",
-      "link": "https://s.shopee.com.br/3VmqUOej7V",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mub1k5ao5wjk2b",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820m4-mub1k5ao5wjk2b"
-      ],
-      "vendas": 146,
-      "avaliacao": "4.8",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "22294310558",
@@ -870,28 +690,154 @@
       "vendas": 0,
       "avaliacao": "4.9",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
+      "coletado_em": "2026-12-26T20:35:56.475Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "23998108796",
-      "titulo": "Kit 2 Pares de Sapato Social Masculino Oxford Moderno com Fivela",
-      "preco": "119.99",
-      "preco_formatado": "R$ 119,99",
-      "link": "https://s.shopee.com.br/40j75Jcp6e",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4t52c665ub640",
+      "id": "22199407844",
+      "titulo": "Cheirinho para Carro Árabe  Aromatizante Automotivo 10mlIdeal para Uber | Escolha Aroma",
+      "preco": "19.8",
+      "preco_formatado": "R$ 19,80",
+      "link": "https://s.shopee.com.br/5LEUflOwqe",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mlin53jljy1166",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-7r98o-m4t52c665ub640"
+        "https://cf.shopee.com.br/file/br-11134207-820m4-mlin53jljy1166"
       ],
-      "vendas": 96,
+      "vendas": 3918,
+      "avaliacao": "4.8",
+      "desconto_percentual": 21,
+      "coletado_em": "2026-12-26T20:35:56.475Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "20298138939",
+      "titulo": "Paralama Traseiro Titan 150 2009 até 2013 Titan 150 Mix Todas Fan 150 Esi 2009 a 2013",
+      "preco": "78.4",
+      "preco_formatado": "R$ 78,40",
+      "link": "https://s.shopee.com.br/6fjsGDJs8m",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ab-mu27c7ozv5dy1a",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134201-825ab-mu27c7ozv5dy1a"
+      ],
+      "vendas": 107,
       "avaliacao": "4.9",
-      "desconto_percentual": 40,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
+      "desconto_percentual": 2,
+      "coletado_em": "2026-12-26T20:35:56.475Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "58250147016",
+      "titulo": "Kit com 10 Taças de Champanhe /  Espumante Acrílico -  Transparente Com Borda Dourada - Obs:  Liso, sem personalização",
+      "preco": "49.9",
+      "preco_formatado": "R$ 49,90",
+      "link": "https://s.shopee.com.br/2BHStwwreD",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfgg3ffm68061",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfgg3ffm68061"
+      ],
+      "vendas": 111,
+      "avaliacao": "4.9",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "22196257380",
+      "titulo": "Filtro Ar Esportivo Lavavel Titan Fan125 150 Bros Xre190 Pop *SEM MOLDURA*",
+      "preco": "48.9",
+      "preco_formatado": "R$ 48,90",
+      "link": "https://s.shopee.com.br/9fNTpjLeP0",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5imoup7owqa67",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-7r98o-m5imoup7owqa67"
+      ],
+      "vendas": 574,
+      "avaliacao": "4.8",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "22999649181",
+      "titulo": "Bolsa De Ferramentas Impermeável Mala Para Ferramentas Maleta Reforçada Multifuncional Eletricista Mecânico Uso Geral",
+      "preco": "69.89",
+      "preco_formatado": "R$ 69,89",
+      "link": "https://s.shopee.com.br/4B2YtpIhfi",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mr05ppguqt505b",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lv-mr05ppguqt505b"
+      ],
+      "vendas": 199,
+      "avaliacao": "4.9",
+      "desconto_percentual": 12,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
       "nicho": "moda",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "58220465797",
+      "titulo": "Kit Bola De Natal Personalizada Com Foto Enfeite Arvore Natalina Final De Ano Presente Lembrancinha",
+      "preco": "33.67",
+      "preco_formatado": "R$ 33,67",
+      "link": "https://s.shopee.com.br/3VmqUOej7V",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mub1k5ao5wjk2b",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820m4-mub1k5ao5wjk2b"
+      ],
+      "vendas": 143,
+      "avaliacao": "4.8",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "19398331476",
+      "titulo": "Varal 60/40 Clips Inox Prendedores Roupa Bebe Calcinha Cueca Dobrável Inox",
+      "preco": "30.89",
+      "preco_formatado": "R$ 30,89",
+      "link": "https://s.shopee.com.br/7fcPS3G474",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg225g1xllacaf",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-81z1k-mg225g1xllacaf"
+      ],
+      "vendas": 2734,
+      "avaliacao": "4.9",
+      "desconto_percentual": 49,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "moda",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "58213985433",
+      "titulo": "Kit Colcha Casal Box 3 Peças Toque de Algodão Macio Luxo Premium + 2 Fronhas *Oferta",
+      "preco": "51.99",
+      "preco_formatado": "R$ 51,99",
+      "link": "https://s.shopee.com.br/3BA05mfznP",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820l7-mx1mklu5bpqa0c",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134201-820l7-mx1mklu5bpqa0c"
+      ],
+      "vendas": 729,
+      "avaliacao": "4.8",
+      "desconto_percentual": 13,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "casa",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "57267166910",
@@ -903,31 +849,31 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-82591-mslwh8f8szr61a"
       ],
-      "vendas": 290,
+      "vendas": 298,
       "avaliacao": "4.7",
       "desconto_percentual": 13,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "16892189215",
-      "titulo": "Bicicleta  Aro 29 GT Sprint MX7 24V index Freio Disco Alumínio Suspensão Aero MTB",
-      "preco": "799",
-      "preco_formatado": "R$ 799,00",
-      "link": "https://s.shopee.com.br/5qAlGgN2pn",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me910y70d7nmf6",
+      "id": "58217716573",
+      "titulo": "Bicicleta EléTrica DobráVel Para Adultos 9Cavalo, Pedal Tripulado, Compras Ao Ar Livre, Viagem Bicicleta Scooter EléTric",
+      "preco": "2269.88",
+      "preco_formatado": "R$ 2.269,88",
+      "link": "https://s.shopee.com.br/40j8hWJL0h",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-msuupcouf405c7",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-81z1k-me910y70d7nmf6"
+        "https://cf.shopee.com.br/file/br-11134207-820l8-msuupcouf405c7"
       ],
-      "vendas": 286,
-      "avaliacao": "4.7",
-      "desconto_percentual": 38,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
+      "vendas": 213,
+      "avaliacao": "4.9",
+      "desconto_percentual": 58,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "22998819222",
@@ -942,28 +888,28 @@
       "vendas": 43,
       "avaliacao": "4.5",
       "desconto_percentual": 35,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
       "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "41634682540",
-      "titulo": "Kit 5 Ursinho Pelúcia Pendente De Natal Enfeite Para Árvore Decoração Natalina",
-      "preco": "72.99",
-      "preco_formatado": "R$ 72,99",
-      "link": "https://s.shopee.com.br/4qIE4qZePt",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mvgmc0dzq7lv28",
+      "id": "58258955441",
+      "titulo": "Alicates Fertak Bico, Corte, Universal e Pressão — Avulso ou Kit 3 e 4 Peças",
+      "preco": "24.9",
+      "preco_formatado": "R$ 24,90",
+      "link": "https://s.shopee.com.br/5frL4NNgAk",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lu-mw3arkywcsn43e",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lj-mvgmc0dzq7lv28"
+        "https://cf.shopee.com.br/file/br-11134201-820lu-mw3arkywcsn43e"
       ],
-      "vendas": 507,
-      "avaliacao": "4.9",
-      "desconto_percentual": 7,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
+      "vendas": 95,
+      "avaliacao": "4.8",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
-      "nicho": "pets",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "nicho": "ferramentas",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "58268716873",
@@ -975,31 +921,67 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lx-mtevqbu8j1tu72"
       ],
-      "vendas": 150,
+      "vendas": 112,
       "avaliacao": "4.8",
       "desconto_percentual": 41,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
       "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "58257841790",
-      "titulo": "Kit 5 Potes Mantimentos Arroz Feijão Café Açúcar Sal Mickey e Minnie",
-      "preco": "24.99",
-      "preco_formatado": "R$ 24,99",
-      "link": "https://s.shopee.com.br/8Ks6FHQj6s",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262a-mmdy4veja2v45e",
+      "id": "23998108796",
+      "titulo": "Kit 2 Pares de Sapato Social Masculino Oxford Moderno com Fivela",
+      "preco": "119.99",
+      "preco_formatado": "R$ 119,99",
+      "link": "https://s.shopee.com.br/40j75Jcp6e",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4t52c665ub640",
       "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-8262a-mmdy4veja2v45e"
+        "https://cf.shopee.com.br/file/br-11134207-7r98o-m4t52c665ub640"
       ],
-      "vendas": 1330,
+      "vendas": 96,
+      "avaliacao": "4.9",
+      "desconto_percentual": 40,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "moda",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "41634682540",
+      "titulo": "Kit 5 Ursinho Pelúcia Pendente De Natal Enfeite Para Árvore Decoração Natalina",
+      "preco": "72.99",
+      "preco_formatado": "R$ 72,99",
+      "link": "https://s.shopee.com.br/4qIE4qZePt",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mvgmc0dzq7lv28",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lj-mvgmc0dzq7lv28"
+      ],
+      "vendas": 479,
+      "avaliacao": "4.9",
+      "desconto_percentual": 7,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "pets",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "16892189215",
+      "titulo": "Bicicleta  Aro 29 GT Sprint MX7 24V index Freio Disco Alumínio Suspensão Aero MTB",
+      "preco": "799",
+      "preco_formatado": "R$ 799,00",
+      "link": "https://s.shopee.com.br/5qAlGgN2pn",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me910y70d7nmf6",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-81z1k-me910y70d7nmf6"
+      ],
+      "vendas": 254,
       "avaliacao": "4.7",
       "desconto_percentual": 38,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "58211330527",
@@ -1011,31 +993,13 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lm-moo1fbllw6wwa9"
       ],
-      "vendas": 68,
+      "vendas": 66,
       "avaliacao": "4.5",
       "desconto_percentual": 41,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
       "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58216167487",
-      "titulo": "Bota Coturno Masculino Adventure De Qualidade e Barato Mega Oferta",
-      "preco": "57.99",
-      "preco_formatado": "R$ 57,99",
-      "link": "https://s.shopee.com.br/9ARDEoNYPz",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mx2j1ps8sef739",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820mh-mx2j1ps8sef739"
-      ],
-      "vendas": 2715,
-      "avaliacao": "4.1",
-      "desconto_percentual": 3,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "21198286873",
@@ -1047,67 +1011,13 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-81z1k-me7jhbi32byad0"
       ],
-      "vendas": 30339,
+      "vendas": 29689,
       "avaliacao": "4.8",
       "desconto_percentual": 30,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
       "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58268909323",
-      "titulo": "4 In 1 Kit Ferramentas Eletrica Parafusadeira Martelete Esmerilhadeira Lixadeira Furadeira Chave Impacto",
-      "preco": "598.99",
-      "preco_formatado": "R$ 598,99",
-      "link": "https://s.shopee.com.br/1W1m6iqjye",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mtia13qcn01vb8",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lx-mtia13qcn01vb8"
-      ],
-      "vendas": 427,
-      "avaliacao": "4.8",
-      "desconto_percentual": 63,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "ferramentas",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58263641260",
-      "titulo": "Kit 4 Cadeiras Junco + Mesinha Sintético para Jardim Piscina Área Externa Sacada Varanda Gourmet",
-      "preco": "529.9",
-      "preco_formatado": "R$ 529,90",
-      "link": "https://s.shopee.com.br/115VVnoFCI",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82589-mw47wpmlmpl4d7",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-82589-mw47wpmlmpl4d7"
-      ],
-      "vendas": 460,
-      "avaliacao": "4.7",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:44:59.174Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58219268312",
-      "titulo": "Caixa Metálica Sanfonada Para Ferramentas Com 3 Gavetas Vonder",
-      "preco": "78.89",
-      "preco_formatado": "R$ 78,89",
-      "link": "https://s.shopee.com.br/8VBWRaQ5lv",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mtpkh898bw8zcb",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820li-mtpkh898bw8zcb"
-      ],
-      "vendas": 65,
-      "avaliacao": "4.9",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "ferramentas",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "21698269885",
@@ -1119,49 +1029,103 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-7rdw7-mch8ezqxjkxfd2"
       ],
-      "vendas": 312,
+      "vendas": 309,
       "avaliacao": "4.9",
       "desconto_percentual": 7,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "22194647859",
-      "titulo": "Protetor Motor Mata Cachorro Frances Moto Titan 125 150 160 preto cromado",
-      "preco": "62.99",
-      "preco_formatado": "R$ 62,99",
-      "link": "https://s.shopee.com.br/8AYg2yRMRp",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mptbr6umjfnmd4",
+      "id": "58257841790",
+      "titulo": "Kit 5 Potes Mantimentos Arroz Feijão Café Açúcar Sal Mickey e Minnie",
+      "preco": "24.99",
+      "preco_formatado": "R$ 24,99",
+      "link": "https://s.shopee.com.br/8Ks6FHQj6s",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262a-mmdy4veja2v45e",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lx-mptbr6umjfnmd4"
+        "https://cf.shopee.com.br/file/sg-11134201-8262a-mmdy4veja2v45e"
       ],
-      "vendas": 80,
-      "avaliacao": "4.9",
-      "desconto_percentual": 51,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
+      "vendas": 1314,
+      "avaliacao": "4.7",
+      "desconto_percentual": 38,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
-      "nicho": "pets",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "58221699020",
-      "titulo": "Kit Colcha Imperial Cetim Luxo com Babado 3 Peças Casal e Solteiro   Cobre Leito + 2 Porta Travesseiros",
-      "preco": "99",
-      "preco_formatado": "R$ 99,00",
-      "link": "https://s.shopee.com.br/1qecVKy8KF",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825at-muv0kvqk86ptcd",
+      "id": "58263641260",
+      "titulo": "Kit 4 Cadeiras Junco + Mesinha Sintético para Jardim Piscina Área Externa Sacada Varanda Gourmet",
+      "preco": "529.9",
+      "preco_formatado": "R$ 529,90",
+      "link": "https://s.shopee.com.br/115VVnoFCI",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82589-mw47wpmlmpl4d7",
       "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-825at-muv0kvqk86ptcd"
+        "https://cf.shopee.com.br/file/sg-11134201-82589-mw47wpmlmpl4d7"
       ],
-      "vendas": 20,
-      "avaliacao": "4.8",
+      "vendas": 452,
+      "avaliacao": "4.7",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
+      "coletado_em": "2026-12-26T20:35:57.563Z",
       "fonte": "shopee-products-v2",
       "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "58268909323",
+      "titulo": "4 In 1 Kit Ferramentas Eletrica Parafusadeira Martelete Esmerilhadeira Lixadeira Furadeira Chave Impacto",
+      "preco": "598.99",
+      "preco_formatado": "R$ 598,99",
+      "link": "https://s.shopee.com.br/1W1m6iqjye",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mtia13qcn01vb8",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lx-mtia13qcn01vb8"
+      ],
+      "vendas": 418,
+      "avaliacao": "4.8",
+      "desconto_percentual": 63,
+      "coletado_em": "2026-12-26T20:35:57.563Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "ferramentas",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "58219268312",
+      "titulo": "Caixa Metálica Sanfonada Para Ferramentas Com 3 Gavetas Vonder",
+      "preco": "78.89",
+      "preco_formatado": "R$ 78,89",
+      "link": "https://s.shopee.com.br/8VBWRaQ5lv",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mtpkh898bw8zcb",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820li-mtpkh898bw8zcb"
+      ],
+      "vendas": 69,
+      "avaliacao": "4.9",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:58.687Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "ferramentas",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "51269236226",
+      "titulo": "Plaquinha Decorativa Mini Jesus MDF Efeito 3D A Rocha em que minha casa está firmada Decoração Enfeite  Porta Ore Confie",
+      "preco": "32.98",
+      "preco_formatado": "R$ 32,98",
+      "link": "https://s.shopee.com.br/5Av4TSYNjz",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820l9-muamoy62xeyp58",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134201-820l9-muamoy62xeyp58"
+      ],
+      "vendas": 38,
+      "avaliacao": "5",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:58.687Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "casa",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "23592485195",
@@ -1176,28 +1140,118 @@
       "vendas": 10,
       "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
+      "coletado_em": "2026-12-26T20:35:58.687Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "51269236226",
-      "titulo": "Plaquinha Decorativa Mini Jesus MDF Efeito 3D A Rocha em que minha casa está firmada Decoração Enfeite  Porta Ore Confie",
-      "preco": "32.98",
-      "preco_formatado": "R$ 32,98",
-      "link": "https://s.shopee.com.br/5Av4TSYNjz",
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820l9-muamoy62xeyp58",
+      "id": "58221699020",
+      "titulo": "Kit Colcha Imperial Cetim Luxo com Babado 3 Peças Casal e Solteiro   Cobre Leito + 2 Porta Travesseiros",
+      "preco": "99",
+      "preco_formatado": "R$ 99,00",
+      "link": "https://s.shopee.com.br/1qecVKy8KF",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825at-muv0kvqk86ptcd",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134201-820l9-muamoy62xeyp58"
+        "https://cf.shopee.com.br/file/sg-11134201-825at-muv0kvqk86ptcd"
       ],
-      "vendas": 39,
-      "avaliacao": "5",
+      "vendas": 21,
+      "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
+      "coletado_em": "2026-12-26T20:35:58.687Z",
       "fonte": "shopee-products-v2",
       "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "58216167487",
+      "titulo": "Bota Coturno Masculino Adventure De Qualidade e Barato Mega Oferta",
+      "preco": "57.99",
+      "preco_formatado": "R$ 57,99",
+      "link": "https://s.shopee.com.br/9ARDEoNYPz",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mx2j1ps8sef739",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820mh-mx2j1ps8sef739"
+      ],
+      "vendas": 2662,
+      "avaliacao": "4.1",
+      "desconto_percentual": 3,
+      "coletado_em": "2026-12-26T20:35:58.687Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "40284836189",
+      "titulo": "Árvore de Natal 1,20m Kit Completo 121 Enfeites Pinheiro Verde Decorado Natalino Premium",
+      "preco": "69.99",
+      "preco_formatado": "R$ 69,99",
+      "link": "https://s.shopee.com.br/4VfNgEav5n",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mto311tdw7pf20",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lc-mto311tdw7pf20"
+      ],
+      "vendas": 1478,
+      "avaliacao": "4.6",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:58.687Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "22194647859",
+      "titulo": "Protetor Motor Mata Cachorro Frances Moto Titan 125 150 160 preto cromado",
+      "preco": "62.99",
+      "preco_formatado": "R$ 62,99",
+      "link": "https://s.shopee.com.br/8AYg2yRMRp",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mptbr6umjfnmd4",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lx-mptbr6umjfnmd4"
+      ],
+      "vendas": 81,
+      "avaliacao": "4.9",
+      "desconto_percentual": 51,
+      "coletado_em": "2026-12-26T20:35:58.687Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "pets",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "46868561309",
+      "titulo": "Kit 100 Bolas Natal Com Estrela Brinde Ponteira Flor Enfeite  Decoração Árvore Mista OU KIT Com 50 Bolinhas",
+      "preco": "69.98",
+      "preco_formatado": "R$ 69,98",
+      "link": "https://s.shopee.com.br/gSf7BpVsC",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218"
+      ],
+      "vendas": 374,
+      "avaliacao": "4.9",
+      "desconto_percentual": 44,
+      "coletado_em": "2026-12-26T20:35:58.687Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "pets",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "58268692410",
+      "titulo": "Suporte de Parede Duplo Porta Controle Remoto TV Ar Condicionado Ventilador Organizador Universal Sem Furo",
+      "preco": "13.89",
+      "preco_formatado": "R$ 13,89",
+      "link": "https://s.shopee.com.br/8poMqCOp5t",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mtekqvmj96gw9a",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lc-mtekqvmj96gw9a"
+      ],
+      "vendas": 372,
+      "avaliacao": "5",
+      "desconto_percentual": 55,
+      "coletado_em": "2026-12-26T20:35:58.687Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "eletronicos",
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "21599581551",
@@ -1212,208 +1266,28 @@
       "vendas": 2,
       "avaliacao": "4.7",
       "desconto_percentual": 34,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
+      "coletado_em": "2026-12-26T20:35:58.687Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
-      "id": "58269002197",
-      "titulo": "Kit Colcha Seda CETIM Matelado Cobre Leito Casal e Solteiro com Fronhas Bordadas Babado Franzido",
-      "preco": "72.9",
-      "preco_formatado": "R$ 72,90",
-      "link": "https://s.shopee.com.br/qm5JUosXF",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mtjlbursvkzl97",
+      "id": "23195187546",
+      "titulo": "Kit Colcha Seda CETIM Matelado com Babado Casal ou Solteiro 2 ou 3 Peças com Fronha Bordada",
+      "preco": "95.9",
+      "preco_formatado": "R$ 95,90",
+      "link": "https://s.shopee.com.br/3BA1hzMVhc",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mw1o8tx82upt1b",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lp-mtjlbursvkzl97"
+        "https://cf.shopee.com.br/file/br-11134207-820m9-mw1o8tx82upt1b"
       ],
-      "vendas": 671,
-      "avaliacao": "4.8",
-      "desconto_percentual": 40,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
+      "vendas": 18,
+      "avaliacao": "4.9",
+      "desconto_percentual": 26,
+      "coletado_em": "2026-12-26T20:35:58.688Z",
       "fonte": "shopee-products-v2",
       "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "54954306175",
-      "titulo": "Kit 3 camisas Camiseta Polo Manga Curta Com Ziper Masculina Malha Canelada",
-      "preco": "98.28",
-      "preco_formatado": "R$ 98,28",
-      "link": "https://s.shopee.com.br/A00Kvqdb0i",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjo8258t87b5d4",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-81ztc-mjo8258t87b5d4"
-      ],
-      "vendas": 4628,
-      "avaliacao": "4.8",
-      "desconto_percentual": 22,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "moda",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "40284836189",
-      "titulo": "Árvore de Natal 1,20m Kit Completo 121 Enfeites Pinheiro Verde Decorado Natalino Premium",
-      "preco": "69.99",
-      "preco_formatado": "R$ 69,99",
-      "link": "https://s.shopee.com.br/4VfNgEav5n",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mto311tdw7pf20",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lc-mto311tdw7pf20"
-      ],
-      "vendas": 1497,
-      "avaliacao": "4.6",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "22194092165",
-      "titulo": "Maleta De Ferramentas Stone Pro Aço Alta - 13\" ou 16\" 25768 Arqplast Preta e Laranja",
-      "preco": "29.9",
-      "preco_formatado": "R$ 29,90",
-      "link": "https://s.shopee.com.br/4fynsXaHkq",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mlmdmry23x1j53",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820li-mlmdmry23x1j53"
-      ],
-      "vendas": 393,
-      "avaliacao": "4.8",
-      "desconto_percentual": 40,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "ferramentas",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58268692410",
-      "titulo": "Suporte de Parede Duplo Porta Controle Remoto TV Ar Condicionado Ventilador Organizador Universal Sem Furo",
-      "preco": "13.89",
-      "preco_formatado": "R$ 13,89",
-      "link": "https://s.shopee.com.br/8poMqCOp5t",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mtekqvmj96gw9a",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lc-mtekqvmj96gw9a"
-      ],
-      "vendas": 377,
-      "avaliacao": "5",
-      "desconto_percentual": 55,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "46868561309",
-      "titulo": "Kit 100 Bolas Natal Com Estrela Brinde Ponteira Flor Enfeite  Decoração Árvore Mista OU KIT Com 50 Bolinhas",
-      "preco": "69.98",
-      "preco_formatado": "R$ 69,98",
-      "link": "https://s.shopee.com.br/gSf7BpVsC",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218"
-      ],
-      "vendas": 391,
-      "avaliacao": "4.9",
-      "desconto_percentual": 44,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "pets",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "23799864261",
-      "titulo": "Jogo de Copos Long Drink Natal Aruba 465ml Nadir Vidro Decorado Natalino Ceia Festa Presente Kit 6 Unidades",
-      "preco": "91.39",
-      "preco_formatado": "R$ 91,39",
-      "link": "https://s.shopee.com.br/2BHStwoCci",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mu2emxgv2dj7f6",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820l8-mu2emxgv2dj7f6"
-      ],
-      "vendas": 149,
-      "avaliacao": "4.9",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:01.349Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "20420779647",
-      "titulo": "Churrasqueira a Bafo Portátil para Pescaria Viagens Camping Material Resistente",
-      "preco": "109.9",
-      "preco_formatado": "R$ 109,90",
-      "link": "https://s.shopee.com.br/907n2VOBkw",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc55mc5rhodjb3",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-7r98o-mc55mc5rhodjb3"
-      ],
-      "vendas": 646,
-      "avaliacao": "4.7",
-      "desconto_percentual": 27,
-      "coletado_em": "2026-12-26T16:45:01.350Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "23594149969",
-      "titulo": "Kit 5 Caixas Organizadoras com Tampa Cesto Grande de Plástico 2 Litros 4,5 Litros 17 Litros",
-      "preco": "76.43",
-      "preco_formatado": "R$ 76,43",
-      "link": "https://s.shopee.com.br/gSf7BtufZ",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mqvxcnrv84joe4",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lj-mqvxcnrv84joe4"
-      ],
-      "vendas": 2555,
-      "avaliacao": "4.9",
-      "desconto_percentual": 28,
-      "coletado_em": "2026-12-26T16:45:01.350Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "21276599648",
-      "titulo": "Bota Caterpillar Trilha Coturno Adventure Envio Rápido",
-      "preco": "74.99",
-      "preco_formatado": "R$ 74,99",
-      "link": "https://s.shopee.com.br/1LiLuQ02L6",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-munuitt6odfk97",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820mg-munuitt6odfk97"
-      ],
-      "vendas": 553,
-      "avaliacao": "4.5",
-      "desconto_percentual": 53,
-      "coletado_em": "2026-12-26T16:45:01.350Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58218853157",
-      "titulo": "Kit 3 Prateleira de Reto Vidro Porta Shampoo Organizador Objetos Para Banheiro Cozinha e Lavanderia",
-      "preco": "17.85",
-      "preco_formatado": "R$ 17,85",
-      "link": "https://s.shopee.com.br/qm7bihlz7",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mth6zf6ly3nl27",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lj-mth6zf6ly3nl27"
-      ],
-      "vendas": 602,
-      "avaliacao": "4.7",
-      "desconto_percentual": 15,
-      "coletado_em": "2026-12-26T16:45:01.350Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "beleza",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
     },
     {
       "id": "56619141652",
@@ -1425,13 +1299,67 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134275-8259w-mu8n01ne1ypu3a"
       ],
-      "vendas": 415,
+      "vendas": 384,
       "avaliacao": "4.6",
       "desconto_percentual": 55,
-      "coletado_em": "2026-12-26T16:45:01.350Z",
+      "coletado_em": "2026-12-26T20:35:58.688Z",
       "fonte": "shopee-products-v2",
       "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.612Z"
+    },
+    {
+      "id": "23799864261",
+      "titulo": "Jogo de Copos Long Drink Natal Aruba 465ml Nadir Vidro Decorado Natalino Ceia Festa Presente Kit 6 Unidades",
+      "preco": "91.39",
+      "preco_formatado": "R$ 91,39",
+      "link": "https://s.shopee.com.br/2BHStwoCci",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mu2emxgv2dj7f6",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820l8-mu2emxgv2dj7f6"
+      ],
+      "vendas": 127,
+      "avaliacao": "4.9",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:35:58.688Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "casa",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "22194092165",
+      "titulo": "Maleta De Ferramentas Stone Pro Aço Alta - 13\" ou 16\" 25768 Arqplast Preta e Laranja",
+      "preco": "29.9",
+      "preco_formatado": "R$ 29,90",
+      "link": "https://s.shopee.com.br/4fynsXaHkq",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mlmdmry23x1j53",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820li-mlmdmry23x1j53"
+      ],
+      "vendas": 396,
+      "avaliacao": "4.8",
+      "desconto_percentual": 40,
+      "coletado_em": "2026-12-26T20:35:58.688Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "ferramentas",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "58269002197",
+      "titulo": "Kit Colcha Seda CETIM Matelado Cobre Leito Casal e Solteiro com Fronhas Bordadas Babado Franzido",
+      "preco": "72.9",
+      "preco_formatado": "R$ 72,90",
+      "link": "https://s.shopee.com.br/qm5JUosXF",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mtjlbursvkzl97",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lp-mtjlbursvkzl97"
+      ],
+      "vendas": 675,
+      "avaliacao": "4.8",
+      "desconto_percentual": 40,
+      "coletado_em": "2026-12-26T20:35:58.688Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "casa",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     },
     {
       "id": "50450995823",
@@ -1446,64 +1374,10 @@
       "vendas": 3,
       "avaliacao": "5",
       "desconto_percentual": 5,
-      "coletado_em": "2026-12-26T16:45:01.350Z",
+      "coletado_em": "2026-12-26T20:35:58.688Z",
       "fonte": "shopee-products-v2",
       "nicho": "beleza",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58219283002",
-      "titulo": "Almofadas Retangular Laço Natal Decoração Super Elegante",
-      "preco": "48.9",
-      "preco_formatado": "R$ 48,90",
-      "link": "https://s.shopee.com.br/7fcS8Ar0Hv",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mtpm0s47ioldcf",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820le-mtpm0s47ioldcf"
-      ],
-      "vendas": 420,
-      "avaliacao": "4.9",
-      "desconto_percentual": 46,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "pets",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "23195187546",
-      "titulo": "Kit Colcha Seda CETIM Matelado com Babado Casal ou Solteiro 2 ou 3 Peças com Fronha Bordada",
-      "preco": "95.9",
-      "preco_formatado": "R$ 95,90",
-      "link": "https://s.shopee.com.br/3BA1hzMVhc",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mw1o8tx82upt1b",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820m9-mw1o8tx82upt1b"
-      ],
-      "vendas": 16,
-      "avaliacao": "4.9",
-      "desconto_percentual": 26,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "22499247158",
-      "titulo": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
-      "preco": "31.99",
-      "preco_formatado": "R$ 31,99",
-      "link": "https://s.shopee.com.br/8AYij5p6H2",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mik9ovwbhszk62",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-81zvk-mik9ovwbhszk62"
-      ],
-      "vendas": 1651,
-      "avaliacao": "4.6",
-      "desconto_percentual": 45,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     },
     {
       "id": "23298946639",
@@ -1518,64 +1392,10 @@
       "vendas": 1,
       "avaliacao": "4.8",
       "desconto_percentual": 22,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
+      "coletado_em": "2026-12-26T20:35:58.688Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "20999202881",
-      "titulo": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha E Apoio Para Pés",
-      "preco": "469",
-      "preco_formatado": "R$ 469,00",
-      "link": "https://s.shopee.com.br/8Ks8vOoSw7",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd"
-      ],
-      "vendas": 1945,
-      "avaliacao": "4.9",
-      "desconto_percentual": 33,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "58207163657",
-      "titulo": "Kit Colcha de Cama Casal Box e King com Babado  Oxford 3 Peças Cobre-Leito King Size com 2 Porta-Travesseiros  *Promoção",
-      "preco": "79.98",
-      "preco_formatado": "R$ 79,98",
-      "link": "https://s.shopee.com.br/80FIWmpjc1",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mt58tvz5r21357",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820le-mt58tvz5r21357"
-      ],
-      "vendas": 41,
-      "avaliacao": "4.9",
-      "desconto_percentual": 24,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "22098878065",
-      "titulo": "Chinelo Bandeirinha Original Sandalia De Dedo Unissex Verão. Presente para o Dia dos Pais",
-      "preco": "19.9",
-      "preco_formatado": "R$ 19,90",
-      "link": "https://s.shopee.com.br/8poPWJmYvE",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hw-me1mqqajx1c73f",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-824hw-me1mqqajx1c73f"
-      ],
-      "vendas": 6725,
-      "avaliacao": "4.7",
-      "desconto_percentual": 20,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "moda",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     },
     {
       "id": "58268145327",
@@ -1587,31 +1407,85 @@
       "imagens": [
         "https://cf.shopee.com.br/file/sg-11134201-825al-mt4v4h6xmy9w57"
       ],
-      "vendas": 14,
+      "vendas": 16,
       "avaliacao": "4.9",
       "desconto_percentual": 25,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
+      "coletado_em": "2026-12-26T20:35:58.688Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     },
     {
-      "id": "22193060864",
-      "titulo": "Macaquinho feminino Tercido Alfaiataria Coleção Nova",
-      "preco": "143.8",
-      "preco_formatado": "R$ 143,80",
-      "link": "https://s.shopee.com.br/9ARFuvlIFK",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvn65iy7oja6fb",
+      "id": "22898199528",
+      "titulo": "Parafusadeira e Furadeira c 2 Baterias + Maleta ou Parafusadeira c Jogo de Ferramentas Profissional",
+      "preco": "69.99",
+      "preco_formatado": "R$ 69,99",
+      "link": "https://s.shopee.com.br/W9Hb0IHpq",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95035ynuhvmda",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-7r98o-lvn65iy7oja6fb"
+        "https://cf.shopee.com.br/file/br-11134207-7r98o-m95035ynuhvmda"
       ],
-      "vendas": 144,
-      "avaliacao": "4.8",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
+      "vendas": 114,
+      "avaliacao": "4.6",
+      "desconto_percentual": 55,
+      "coletado_em": "2026-12-26T20:35:58.688Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "ferramentas",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "23594149969",
+      "titulo": "Kit 5 Caixas Organizadoras com Tampa Cesto Grande de Plástico 2 Litros 4,5 Litros 17 Litros",
+      "preco": "76.43",
+      "preco_formatado": "R$ 76,43",
+      "link": "https://s.shopee.com.br/gSf7BtufZ",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mqvxcnrv84joe4",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lj-mqvxcnrv84joe4"
+      ],
+      "vendas": 2522,
+      "avaliacao": "4.9",
+      "desconto_percentual": 28,
+      "coletado_em": "2026-12-26T20:35:58.688Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "casa",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "22094965111",
+      "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
+      "preco": "29.99",
+      "preco_formatado": "R$ 29,99",
+      "link": "https://s.shopee.com.br/20y2hdxUzA",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muzr096xw3r47e",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820m3-muzr096xw3r47e"
+      ],
+      "vendas": 2872,
+      "avaliacao": "4.7",
+      "desconto_percentual": 58,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "ferramentas",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "20420779647",
+      "titulo": "Churrasqueira a Bafo Portátil para Pescaria Viagens Camping Material Resistente",
+      "preco": "109.9",
+      "preco_formatado": "R$ 109,90",
+      "link": "https://s.shopee.com.br/907n2VOBkw",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc55mc5rhodjb3",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-7r98o-mc55mc5rhodjb3"
+      ],
+      "vendas": 630,
+      "avaliacao": "4.7",
+      "desconto_percentual": 27,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     },
     {
       "id": "58266620271",
@@ -1623,103 +1497,121 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820mg-ms4k8uv4t62t15"
       ],
-      "vendas": 51,
+      "vendas": 44,
       "avaliacao": "4.9",
       "desconto_percentual": 39,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
+      "coletado_em": "2026-12-26T20:36:00.610Z",
       "fonte": "shopee-products-v2",
       "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     },
     {
-      "id": "58220492149",
-      "titulo": "Bermuda Short Jeans Skinny Feminino Meia Coxa Azul Claro Coquete Com Faixa Lateral De Laços E Corações Bordados Elastano",
+      "id": "21276599648",
+      "titulo": "Bota Caterpillar Trilha Coturno Adventure Envio Rápido",
       "preco": "74.99",
       "preco_formatado": "R$ 74,99",
-      "link": "https://s.shopee.com.br/9V46JXk1ZQ",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mubi8x4mkf7md2",
+      "link": "https://s.shopee.com.br/1LiLuQ02L6",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-munuitt6odfk97",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lw-mubi8x4mkf7md2"
+        "https://cf.shopee.com.br/file/br-11134207-820mg-munuitt6odfk97"
       ],
-      "vendas": 102,
-      "avaliacao": "4.9",
-      "desconto_percentual": 12,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "moda",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "22494366357",
-      "titulo": "Jogo de Panelas 5 Peças + Leiteira e Jogo de Talheres Resistente",
-      "preco": "159.99",
-      "preco_formatado": "R$ 159,99",
-      "link": "https://s.shopee.com.br/9Kkg7EkeuP",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mu0yh4clzzlv09",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lu-mu0yh4clzzlv09"
-      ],
-      "vendas": 80,
-      "avaliacao": "4.6",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "23931899885",
-      "titulo": "Macacao Feminino Decotado Alcinha 2 Fendas Pantalona",
-      "preco": "49.99",
-      "preco_formatado": "R$ 49,99",
-      "link": "https://s.shopee.com.br/9pgwi9iktW",
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-23030-i9ipbpxgmqov21",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134201-23030-i9ipbpxgmqov21"
-      ],
-      "vendas": 0,
-      "avaliacao": "4.7",
-      "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "pets",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "23694969185",
-      "titulo": "Colcha de Babado Queen Percal 3 Peças com 2 Fronhas – Cama Queen Premium",
-      "preco": "53.98",
-      "preco_formatado": "R$ 53,98",
-      "link": "https://s.shopee.com.br/9fNWVqjOEV",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mqnemwfhv7cy4a",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820ls-mqnemwfhv7cy4a"
-      ],
-      "vendas": 33,
-      "avaliacao": "4.8",
-      "desconto_percentual": 30,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
+      "vendas": 543,
+      "avaliacao": "4.5",
+      "desconto_percentual": 53,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     },
     {
-      "id": "22592875862",
-      "titulo": "Computador Gamer I5 8gb Ssd 240gb + Wifi + GT 210 Nvidia",
-      "preco": "1499.99",
-      "preco_formatado": "R$ 1.499,99",
-      "link": "https://s.shopee.com.br/AAJn6lhUDc",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3y0v994pvso75",
+      "id": "58218853157",
+      "titulo": "Kit 3 Prateleira de Reto Vidro Porta Shampoo Organizador Objetos Para Banheiro Cozinha e Lavanderia",
+      "preco": "17.85",
+      "preco_formatado": "R$ 17,85",
+      "link": "https://s.shopee.com.br/qm7bihlz7",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mth6zf6ly3nl27",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-7r98o-m3y0v994pvso75"
+        "https://cf.shopee.com.br/file/br-11134207-820lj-mth6zf6ly3nl27"
       ],
-      "vendas": 178,
+      "vendas": 592,
+      "avaliacao": "4.7",
+      "desconto_percentual": 15,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "beleza",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "21259653255",
+      "titulo": "Porta Temperos de Parede Organizador de Cozinha com Suporte para Papel-Toalha (13)",
+      "preco": "129.99",
+      "preco_formatado": "R$ 129,99",
+      "link": "https://s.shopee.com.br/AUwdVNgDXi",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mnram0snjtogaa",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820mf-mnram0snjtogaa"
+      ],
+      "vendas": 198,
       "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "casa",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "54954306175",
+      "titulo": "Kit 3 camisas Camiseta Polo Manga Curta Com Ziper Masculina Malha Canelada",
+      "preco": "98.28",
+      "preco_formatado": "R$ 98,28",
+      "link": "https://s.shopee.com.br/A00Kvqdb0i",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjo8258t87b5d4",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-81ztc-mjo8258t87b5d4"
+      ],
+      "vendas": 4581,
+      "avaliacao": "4.8",
+      "desconto_percentual": 22,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "moda",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "22499247158",
+      "titulo": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
+      "preco": "31.99",
+      "preco_formatado": "R$ 31,99",
+      "link": "https://s.shopee.com.br/8AYij5p6H2",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mik9ovwbhszk62",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134201-81zvk-mik9ovwbhszk62"
+      ],
+      "vendas": 1690,
+      "avaliacao": "4.6",
+      "desconto_percentual": 45,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
       "fonte": "shopee-products-v2",
       "nicho": "eletronicos",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "20999202881",
+      "titulo": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha E Apoio Para Pés",
+      "preco": "469",
+      "preco_formatado": "R$ 469,00",
+      "link": "https://s.shopee.com.br/8Ks8vOoSw7",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd"
+      ],
+      "vendas": 1952,
+      "avaliacao": "4.9",
+      "desconto_percentual": 33,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     },
     {
       "id": "45254699261",
@@ -1734,28 +1626,118 @@
       "vendas": 9,
       "avaliacao": "4.8",
       "desconto_percentual": 26,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
+      "coletado_em": "2026-12-26T20:36:00.610Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     },
     {
-      "id": "21259653255",
-      "titulo": "Porta Temperos de Parede Organizador de Cozinha com Suporte para Papel-Toalha (13)",
-      "preco": "129.99",
-      "preco_formatado": "R$ 129,99",
-      "link": "https://s.shopee.com.br/AUwdVNgDXi",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mnram0snjtogaa",
+      "id": "41964956527",
+      "titulo": "Relógio Inteligente Para Homens Mulheres Esporte À Prova Dwaterproof Água Fitness Bluetooth Digital Smartwatch iOS Andro",
+      "preco": "76.74",
+      "preco_formatado": "R$ 76,74",
+      "link": "https://s.shopee.com.br/1LiNWcTUQR",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134301-822xd-mo81d0wsq875ff",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820mf-mnram0snjtogaa"
+        "https://cf.shopee.com.br/file/sg-11134301-822xd-mo81d0wsq875ff"
       ],
-      "vendas": 202,
-      "avaliacao": "4.8",
+      "vendas": 4,
+      "avaliacao": "5",
+      "desconto_percentual": 4,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "eletronicos",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "23931899885",
+      "titulo": "Macacao Feminino Decotado Alcinha 2 Fendas Pantalona",
+      "preco": "49.99",
+      "preco_formatado": "R$ 49,99",
+      "link": "https://s.shopee.com.br/9pgwi9iktW",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-23030-i9ipbpxgmqov21",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134201-23030-i9ipbpxgmqov21"
+      ],
+      "vendas": 0,
+      "avaliacao": "4.7",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "pets",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "23694969185",
+      "titulo": "Colcha de Babado Queen Percal 3 Peças com 2 Fronhas – Cama Queen Premium",
+      "preco": "53.98",
+      "preco_formatado": "R$ 53,98",
+      "link": "https://s.shopee.com.br/9fNWVqjOEV",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mqnemwfhv7cy4a",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820ls-mqnemwfhv7cy4a"
+      ],
+      "vendas": 34,
+      "avaliacao": "4.8",
+      "desconto_percentual": 30,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "22494366357",
+      "titulo": "Jogo de Panelas 5 Peças + Leiteira e Jogo de Talheres Resistente",
+      "preco": "159.99",
+      "preco_formatado": "R$ 159,99",
+      "link": "https://s.shopee.com.br/9Kkg7EkeuP",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mu0yh4clzzlv09",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lu-mu0yh4clzzlv09"
+      ],
+      "vendas": 72,
+      "avaliacao": "4.6",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
       "fonte": "shopee-products-v2",
       "nicho": "casa",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "23593919146",
+      "titulo": "Bicicleta Aro 29 Cripto 24 Marchas Freios Disco e Suspensão Pneu Bege",
+      "preco": "882.2",
+      "preco_formatado": "R$ 882,20",
+      "link": "https://s.shopee.com.br/1gLCJ1ylfC",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reow-m8si66n93u9309",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134201-7reow-m8si66n93u9309"
+      ],
+      "vendas": 313,
+      "avaliacao": "4.8",
+      "desconto_percentual": 20,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "22193060864",
+      "titulo": "Macaquinho feminino Tercido Alfaiataria Coleção Nova",
+      "preco": "143.8",
+      "preco_formatado": "R$ 143,80",
+      "link": "https://s.shopee.com.br/9ARFuvlIFK",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvn65iy7oja6fb",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-7r98o-lvn65iy7oja6fb"
+      ],
+      "vendas": 140,
+      "avaliacao": "4.8",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     },
     {
       "id": "53368701386",
@@ -1767,31 +1749,13 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820md-mttl4dpsan7n5e"
       ],
-      "vendas": 743,
+      "vendas": 693,
       "avaliacao": "4.8",
       "desconto_percentual": 33,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
+      "coletado_em": "2026-12-26T20:36:00.610Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
-    },
-    {
-      "id": "23197544477",
-      "titulo": "Conjuntos Feminina Longa Longuete Tendência Gringa Fenda Supex Festa Viagem Ano Novo Natal Olivia",
-      "preco": "49.99",
-      "preco_formatado": "R$ 49,99",
-      "link": "https://s.shopee.com.br/BWRCOJYVk",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvhud43hb3q898",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-7r98o-lvhud43hb3q898"
-      ],
-      "vendas": 71,
-      "avaliacao": "4.6",
-      "desconto_percentual": 75,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
-      "fonte": "shopee-products-v2",
-      "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     },
     {
       "id": "23494524144",
@@ -1803,13 +1767,49 @@
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820lh-msabubf574lg7e"
       ],
-      "vendas": 120,
+      "vendas": 118,
       "avaliacao": "4.8",
       "desconto_percentual": 0,
-      "coletado_em": "2026-12-26T16:45:03.191Z",
+      "coletado_em": "2026-12-26T20:36:00.610Z",
       "fonte": "shopee-products-v2",
       "nicho": "geral",
-      "classificado_em": "2026-12-26T16:45:03.194Z"
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "58220492149",
+      "titulo": "Bermuda Short Jeans Skinny Feminino Meia Coxa Azul Claro Coquete Com Faixa Lateral De Laços E Corações Bordados Elastano",
+      "preco": "74.99",
+      "preco_formatado": "R$ 74,99",
+      "link": "https://s.shopee.com.br/9V46JXk1ZQ",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mubi8x4mkf7md2",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lw-mubi8x4mkf7md2"
+      ],
+      "vendas": 113,
+      "avaliacao": "4.9",
+      "desconto_percentual": 12,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "moda",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
+    },
+    {
+      "id": "19744537944",
+      "titulo": "PNEU TITAN FAN 150 OU 160 /100-90-18/MODELO STRADA/USO SEM CAMARA",
+      "preco": "129.99",
+      "preco_formatado": "R$ 129,99",
+      "link": "https://s.shopee.com.br/qm9PWx13n",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mwaegp74vjep72",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820mf-mwaegp74vjep72"
+      ],
+      "vendas": 162,
+      "avaliacao": "4.6",
+      "desconto_percentual": 0,
+      "coletado_em": "2026-12-26T20:36:00.610Z",
+      "fonte": "shopee-products-v2",
+      "nicho": "geral",
+      "classificado_em": "2026-12-26T20:36:00.613Z"
     }
   ]
 }
